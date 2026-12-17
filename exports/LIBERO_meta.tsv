@@ -1,0 +1,905 @@
+080000c0	int boot_usb_pcd_init(L434_PCD * pcd)	USER_DEFINED	false
+08000186	int boot_usb_pcd_deinit(L434_PCD * pcd)	USER_DEFINED	false
+080001ac	int boot_usb_pcd_start(L434_PCD * pcd)	USER_DEFINED	false
+080001c0	int boot_usb_pcd_stop(L434_PCD * pcd)	USER_DEFINED	false
+080001f6	void boot_usb_pcd_irq(L434_PCD * pcd)	USER_DEFINED	false
+080003b4	int boot_usb_pcd_set_address(L434_PCD * pcd, uint address)	USER_DEFINED	false
+080003e0	int boot_usb_pcd_open_ep(L434_PCD * pcd, uint ep, uint max_packet, uint type)	USER_DEFINED	false
+080006b4	int boot_usb_pcd_close_ep(L434_PCD * pcd, uint ep)	USER_DEFINED	false
+08000830	int boot_usb_pcd_receive(L434_PCD * pcd, uint ep, byte * buffer, uint size)	USER_DEFINED	false
+08000980	uint boot_usb_pcd_rx_count(L434_PCD * pcd, uint ep)	USER_DEFINED	false
+08000996	int boot_usb_pcd_transmit(L434_PCD * pcd, uint ep, byte * buffer, uint size)	USER_DEFINED	false
+08000b1c	int boot_usb_pcd_set_stall(L434_PCD * pcd, uint ep)	USER_DEFINED	false
+08000bb4	int boot_usb_pcd_clear_stall(L434_PCD * pcd, uint ep)	USER_DEFINED	false
+08000c6e	int boot_usb_pcd_flush_stub(L434_PCD * pcd, uint ep)	USER_DEFINED	false
+08000c90	void boot_usb_write_pma(byte * usb, byte * src, uint offset, uint size)	USER_DEFINED	false
+08000cb6	void boot_usb_read_pma(byte * usb, byte * dst, uint offset, uint size)	USER_DEFINED	false
+08000cd2	void boot_usb_pcd_transfer_irq(L434_PCD * pcd)	USER_DEFINED	false
+08001020	void boot_usb_enable_clock_and_irq(L434_PCD * pcd)	USER_DEFINED	false
+0800104a	void boot_usb_pcd_msp_deinit(L434_PCD * pcd)	USER_DEFINED	false
+08001068	void boot_usb_setup_callback(L434_PCD * pcd)	USER_DEFINED	false
+0800107c	void boot_usb_out_callback(L434_PCD * pcd, uint ep)	USER_DEFINED	false
+08001098	void boot_usb_in_callback(L434_PCD * pcd, uint ep)	USER_DEFINED	false
+080010b2	void boot_usb_sof_callback(L434_PCD * pcd)	USER_DEFINED	false
+080010c0	void boot_usb_reset_callback(L434_PCD * pcd)	USER_DEFINED	false
+080010d8	void boot_usb_suspend_callback(L434_PCD * pcd)	USER_DEFINED	false
+080010f8	void boot_usb_resume_callback(L434_PCD * pcd)	USER_DEFINED	false
+0800111c	int boot_usb_ll_init(L434_USB_DevicePrefix * dev)	USER_DEFINED	false
+08001188	int boot_usb_ll_deinit(L434_USB_DevicePrefix * dev)	USER_DEFINED	false
+080011a8	int boot_usb_ll_start(L434_USB_DevicePrefix * dev)	USER_DEFINED	false
+080011c8	int boot_usb_ll_stop(L434_USB_DevicePrefix * dev)	USER_DEFINED	false
+080011e8	int boot_usb_ll_open_ep(L434_USB_DevicePrefix * dev, uint ep, uint type, uint max_packet)	USER_DEFINED	false
+0800120e	int boot_usb_ll_close_ep(L434_USB_DevicePrefix * dev, uint ep)	USER_DEFINED	false
+0800122e	int boot_usb_ll_flush_ep(L434_USB_DevicePrefix * dev, uint ep)	USER_DEFINED	false
+0800124e	int boot_usb_ll_stall_ep(L434_USB_DevicePrefix * dev, uint ep)	USER_DEFINED	false
+0800126e	int boot_usb_ll_clear_stall(L434_USB_DevicePrefix * dev, uint ep)	USER_DEFINED	false
+0800128e	int boot_usb_ll_is_stalled(L434_USB_DevicePrefix * dev, uint ep)	USER_DEFINED	false
+080012b4	int boot_usb_ll_set_address(L434_USB_DevicePrefix * dev, uint address)	USER_DEFINED	false
+080012d4	int boot_usb_ll_transmit(L434_USB_DevicePrefix * dev, uint ep, byte * buffer, uint size)	USER_DEFINED	false
+080012f4	int boot_usb_ll_prepare_receive(L434_USB_DevicePrefix * dev, uint ep, byte * buffer, uint size)	USER_DEFINED	false
+08001314	uint boot_usb_ll_rx_count(L434_USB_DevicePrefix * dev, uint ep)	USER_DEFINED	false
+08001322	void * boot_usb_static_class_buffer(void)	USER_DEFINED	false
+08001338	void boot_usb_static_free_noop(void)	USER_DEFINED	false
+0800133a	void boot_usb_resume_hook_noop(void)	USER_DEFINED	false
+0800133c	int boot_usb_pcd_config_pma(L434_PCD * pcd, uint ep, int double_buffer, uint offset)	USER_DEFINED	false
+0800137e	int boot_usb_enable_battery_charging_detection(L434_PCD * pcd)	USER_DEFINED	false
+080013a0	int boot_usb_enable_lpm(L434_PCD * pcd)	USER_DEFINED	false
+080013c8	void boot_usb_lpm_hook_noop(void)	USER_DEFINED	false
+080013ca	void boot_append_byte_advance_cursor(uchar * * cursor, uint value)	USER_DEFINED	false
+080013d4	void boot_nvic_enable(int irq)	USER_DEFINED	false
+080013e2	void boot_nvic_disable(int irq)	USER_DEFINED	false
+080013f0	void boot_nvic_set_priority(int irq, uint priority)	USER_DEFINED	false
+08001436	void boot_system_reset_early(void)	USER_DEFINED	true
+08001448	void boot_hal_set_priority(int irq, uint priority)	USER_DEFINED	false
+08001450	void boot_hal_enable_irq(int irq)	USER_DEFINED	false
+08001458	void boot_hal_disable_irq(int irq)	USER_DEFINED	false
+08001460	void boot_request_reset_early(void)	USER_DEFINED	false
+08001480	int boot_usb_device_init(L434_USB_DevicePrefix * dev, byte * descriptors, byte id)	USER_DEFINED	false
+080014ae	int boot_usb_device_deinit(L434_USB_DevicePrefix * dev)	USER_DEFINED	false
+080014d8	int boot_usb_register_class(L434_USB_DevicePrefix * dev, byte * ops)	USER_DEFINED	false
+080014ec	int boot_usb_device_start(L434_USB_DevicePrefix * dev)	USER_DEFINED	false
+080014f6	int boot_usb_in_complete_stub(void)	USER_DEFINED	false
+080014fa	int boot_usb_set_class_config(L434_USB_DevicePrefix * dev, byte config)	USER_DEFINED	false
+08001516	int boot_usb_clear_class_config(L434_USB_DevicePrefix * dev, byte config)	USER_DEFINED	false
+08001526	int boot_usb_setup_stage(L434_USB_DevicePrefix * dev, byte * packet)	USER_DEFINED	false
+08001580	int boot_usb_out_stage(L434_USB_DevicePrefix * dev, byte ep, byte * data)	USER_DEFINED	false
+080015ec	int boot_usb_in_stage(L434_USB_DevicePrefix * dev, byte ep, byte * data)	USER_DEFINED	false
+0800169a	int boot_usb_bus_reset(L434_USB_DevicePrefix * dev)	USER_DEFINED	false
+080016de	int boot_usb_set_speed(L434_USB_DevicePrefix * dev, int speed)	USER_DEFINED	false
+080016e4	int boot_usb_suspend(L434_USB_DevicePrefix * dev)	USER_DEFINED	false
+080016f6	int boot_usb_resume(L434_USB_DevicePrefix * dev)	USER_DEFINED	false
+08001704	int boot_usb_start_of_frame(L434_USB_DevicePrefix * dev)	USER_DEFINED	false
+08001720	int boot_usb_device_request(L434_USB_DevicePrefix * dev, L434_USB_Request * req)	USER_DEFINED	false
+0800176c	int boot_usb_interface_request(L434_USB_DevicePrefix * dev, L434_USB_Request * req)	USER_DEFINED	false
+080017a6	int boot_usb_endpoint_request(L434_USB_DevicePrefix * dev, L434_USB_Request * req)	USER_DEFINED	false
+080018d0	void boot_usb_get_descriptor(L434_USB_DevicePrefix * dev, L434_USB_Request * req)	USER_DEFINED	false
+080019fc	void boot_usb_set_address(L434_USB_DevicePrefix * dev, L434_USB_Request * req)	USER_DEFINED	false
+08001a46	void boot_usb_set_configuration(L434_USB_DevicePrefix * dev, L434_USB_Request * req)	USER_DEFINED	false
+08001ae0	void boot_usb_get_configuration(L434_USB_DevicePrefix * dev, L434_USB_Request * req)	USER_DEFINED	false
+08001b18	void boot_usb_get_status(L434_USB_DevicePrefix * dev)	USER_DEFINED	false
+08001b48	void boot_usb_set_feature(L434_USB_DevicePrefix * dev, L434_USB_Request * req)	USER_DEFINED	false
+08001b6e	void boot_usb_clear_feature(L434_USB_DevicePrefix * dev, L434_USB_Request * req)	USER_DEFINED	false
+08001ba2	void boot_usb_parse_setup(L434_USB_Request * req, byte * packet)	USER_DEFINED	false
+08001bca	void boot_usb_stall_control_pipe(L434_USB_DevicePrefix * dev)	USER_DEFINED	false
+08001bde	void boot_usb_make_string_descriptor(char * src, byte * dst, ushort * length)	USER_DEFINED	false
+08001c1a	byte boot_usb_string_length8(char * src)	USER_DEFINED	false
+08001c2e	int boot_usb_control_send(L434_USB_DevicePrefix * dev, byte * data, ushort size)	USER_DEFINED	false
+08001c4c	int boot_usb_control_continue_in(L434_USB_DevicePrefix * dev, byte * data, ushort size)	USER_DEFINED	false
+08001c5c	int boot_usb_control_continue_out(L434_USB_DevicePrefix * dev, byte * data, ushort size)	USER_DEFINED	false
+08001c6c	int boot_usb_control_send_status(L434_USB_DevicePrefix * dev)	USER_DEFINED	false
+08001c84	int boot_usb_control_receive_status(L434_USB_DevicePrefix * dev)	USER_DEFINED	false
+08001cc8	ulonglong boot_signed_divmod(int dividend, int divisor)	USER_DEFINED	false
+08001cce	ulonglong boot_unsigned_divmod(uint dividend, uint divisor)	USER_DEFINED	false
+08001d7c	void boot_div32_zero_hook(void)	USER_DEFINED	false
+08001d7e	void boot_NonMaskableInt_trap(void)	USER_DEFINED	false
+08001d80	int boot_format_engine(void * emit, void * stream, char * format, void * arguments, int mode)	USER_DEFINED	false
+08002a2e	void boot_format_integer(int * state, int spec)	USER_DEFINED	false
+08002b4e	double boot_f64_scale_pow10(double value, uint exponent)	USER_DEFINED	false
+08002b9c	int boot_format_emit_char(void * callback, void * state, int ch)	USER_DEFINED	false
+08002bbe	int boot_format_emit_span(void * callback, void * state, char * src, uint length)	USER_DEFINED	false
+08002bf4	char * boot_string_find_char(char * s, int ch)	USER_DEFINED	false
+08002c06	void boot_SVCall_trap(void)	USER_DEFINED	false
+08002c08	int boot_constraint_report_range(char * message)	USER_DEFINED	false
+08002c50	uint boot_string_length(char * s)	USER_DEFINED	false
+08002c5e	void boot_PendSV_trap(void)	USER_DEFINED	false
+08002c60	byte * boot_memchr(byte * src, byte target, uint n)	USER_DEFINED	false
+08002c76	void boot_WWDG_trap(void)	USER_DEFINED	false
+08002cac	void boot_mem_copy_bytes(void * dst, void * src, uint count)	USER_DEFINED	false
+08002cc6	double boot_f64_div(double x, double y)	USER_DEFINED	false
+08002d88	uint boot_f64_trunc_u32_sat(double x)	USER_DEFINED	false
+08002db6	void boot_FLASH_trap(void)	USER_DEFINED	false
+08002db8	double boot_u32_to_f64(uint x)	USER_DEFINED	false
+08002e92	double boot_f64_sub(double x, double y)	USER_DEFINED	false
+08002f80	double boot_f64_mul(double x, double y)	USER_DEFINED	false
+08003104	longlong boot_i64_divmod(longlong dividend, longlong divisor)	USER_DEFINED	false
+08003142	ulonglong boot_u64_divmod(ulonglong dividend, ulonglong divisor)	USER_DEFINED	false
+080031ac	void boot_constraint_abort(void)	USER_DEFINED	false
+080031b6	void boot_RCC_CRS_trap(void)	USER_DEFINED	false
+080031b8	void boot_div64_zero_hook(void)	USER_DEFINED	false
+080031ba	void boot_EXTI2_3_trap(void)	USER_DEFINED	false
+080031bc	void boot_semihost_exit(void)	USER_DEFINED	false
+080031c8	int boot_rcc_config_oscillators(L434_Osc * cfg)	USER_DEFINED	false
+08003688	int boot_rcc_config_clocks(L434_Clock * cfg, uint latency)	USER_DEFINED	false
+08003804	uint boot_rcc_sysclk_hz(void)	USER_DEFINED	false
+08003894	int boot_set_msi_flash_latency(uint range)	USER_DEFINED	false
+0800391c	uint boot_get_ticks(void)	USER_DEFINED	false
+08003928	void boot_core_set_exception_priority(int irq, uint priority)	USER_DEFINED	false
+0800396e	void boot_init_connection_events(void)	USER_DEFINED	false
+08003ab6	int boot_power_enable_backup_access(void)	USER_DEFINED	false
+08003aee	int boot_systick_init_1ms(uint priority)	USER_DEFINED	false
+08003b26	void boot_clock_setup(void)	USER_DEFINED	false
+08003c0c	int boot_read_connection_flag(void)	USER_DEFINED	false
+08003c3c	void boot_usb_start_session_if_connected(void)	USER_DEFINED	false
+08003d08	void boot_usb_shutdown_active_session(void)	USER_DEFINED	false
+08003d88	void boot_handle_connection_change(void)	USER_DEFINED	false
+08003dbe	void boot_usb_shutdown_if_disconnected(void)	USER_DEFINED	false
+08003df4	void boot_event_configure_mask(uint mask)	USER_DEFINED	false
+08003e98	int boot_event_test_and_clear(uint mask)	USER_DEFINED	false
+08003eb2	void boot_irq_guard_enter(void)	USER_DEFINED	false
+08003ed2	void boot_irq_guard_leave(void)	USER_DEFINED	false
+08003efe	void boot_fatal_loop(void)	USER_DEFINED	false
+08003f64	void boot_power_enable_voltage_detector(void)	USER_DEFINED	false
+08003f70	void boot_enter_deep_sleep(uint mode, int use_wfi)	USER_DEFINED	false
+08003fac	void boot_lcd_init(void)	USER_DEFINED	false
+0800401a	void boot_lcd_blank(void)	USER_DEFINED	false
+08004034	void boot_lcd_clear_digits(void)	USER_DEFINED	false
+08004084	void boot_lcd_draw_character(uchar ascii, uint position)	USER_DEFINED	false
+0800448c	void boot_lcd_show_text4(char * text4)	USER_DEFINED	false
+080044b4	void boot_lcd_set_symbol(uint symbol)	USER_DEFINED	false
+0800456c	void boot_lcd_request_update(void)	USER_DEFINED	false
+08004590	void boot_lcd_show_fault_pc_bits(uint stacked_pc)	USER_DEFINED	false
+0800466a	void boot_lcd_wait_update_idle(void)	USER_DEFINED	false
+080046a0	void boot_mem_fill_bytes(void * dst, uint count, int value)	USER_DEFINED	false
+080046c0	void boot_mem_fill_aligned(void * dst, uint count, int value)	USER_DEFINED	false
+080046fa	void boot_EXTI4_15_trap(void)	USER_DEFINED	false
+080046fc	int boot_rcc_config_peripheral_clocks(L434_PeriphClock * cfg)	USER_DEFINED	false
+080048cc	void boot_rcc_disable_lse_css_and_irq(void)	USER_DEFINED	false
+080048e8	void boot_crs_config_sync(L434_CrsConfig * cfg)	USER_DEFINED	false
+08004944	void boot_gpio_setup(void)	USER_DEFINED	false
+08004b1c	void boot_usb_drive_ph1_low(void)	USER_DEFINED	false
+08004b44	void boot_usb_drive_ph1_high(void)	USER_DEFINED	false
+08004b88	void boot_usb_start_device_stack(void)	USER_DEFINED	false
+08004bae	void boot_usb_deinit_and_reset(void)	USER_DEFINED	false
+08004bf0	void boot_usb_init_media(void)	USER_DEFINED	false
+08004c1e	void boot_usb_mark_disconnected(void)	USER_DEFINED	false
+08004c26	void boot_usb_read_blocks(byte * data, uint block, ushort count)	USER_DEFINED	false
+08004c48	void boot_usb_write_blocks(byte * data, uint block, ushort count)	USER_DEFINED	false
+08004c7c	void boot_usb_read_fat_sector(byte * dst, uint sector)	USER_DEFINED	false
+08004cf6	void boot_usb_dispatch_data_sector(byte * src, uint sector)	USER_DEFINED	false
+08004d0a	void boot_fat_build_mbr(byte * sector)	USER_DEFINED	false
+08004d34	void boot_fat_build_boot_sector(byte * sector)	USER_DEFINED	false
+08004d7c	void boot_fat_render_device_info(uint sector, char * dst)	USER_DEFINED	false
+08004dfa	void boot_fat_read_response_sector(uint sector, byte * dst)	USER_DEFINED	false
+08004e28	void boot_fat_copy_allocation_table(byte * dst)	USER_DEFINED	false
+08004e40	void boot_fat_build_root_directory(byte * dst)	USER_DEFINED	false
+08004ee8	void boot_fat_stamp_entry(byte * entry, int mode)	USER_DEFINED	false
+0800506c	void boot_gpio_init(L434_GpioPort * port, L434_GpioConfig * cfg)	USER_DEFINED	false
+080051f4	int boot_gpio_read_mask(L434_GpioPort * port, uint pins)	USER_DEFINED	false
+08005202	void boot_gpio_write_mask(L434_GpioPort * port, uint pins, int high)	USER_DEFINED	false
+0800522c	int boot_usb_msc_init(L434_USB_DevicePrefix * dev, byte config)	USER_DEFINED	false
+0800528c	int boot_usb_msc_deinit(L434_USB_DevicePrefix * dev, byte config)	USER_DEFINED	false
+080052bc	int boot_usb_msc_setup(L434_USB_DevicePrefix * dev, L434_USB_Request * req)	USER_DEFINED	false
+080053ba	int boot_usb_msc_in(L434_USB_DevicePrefix * dev, byte ep)	USER_DEFINED	false
+080053c4	int boot_usb_msc_out(L434_USB_DevicePrefix * dev, byte ep)	USER_DEFINED	false
+080053ce	byte * boot_usb_msc_high_speed_config(ushort * length)	USER_DEFINED	false
+080053d6	byte * boot_usb_msc_full_speed_config(ushort * length)	USER_DEFINED	false
+080053e2	byte * boot_usb_msc_other_speed_config(ushort * length)	USER_DEFINED	false
+080053ea	byte * boot_usb_msc_qualifier(ushort * length)	USER_DEFINED	false
+08005404	int boot_usb_register_storage(L434_USB_DevicePrefix * dev, byte * ops)	USER_DEFINED	false
+08005412	void boot_TSC_trap(void)	USER_DEFINED	false
+08005414	longlong boot_time_invalid_sentinel(longlong * out)	USER_DEFINED	false
+0800542c	void boot_usb_reset_transfer_context(void)	USER_DEFINED	false
+08005444	void boot_process_usb_stream(byte * data, uint length)	USER_DEFINED	false
+08005632	byte * boot_usb_response_data(void)	USER_DEFINED	false
+08005638	uint boot_usb_response_size(void)	USER_DEFINED	false
+0800563e	int boot_frame_matches(uint tag, uint length)	USER_DEFINED	false
+08005678	int boot_frame_payload_matches(uint tag, byte * expected, uint length)	USER_DEFINED	false
+080056b2	void boot_classify_frame(uint * tag, int * error)	USER_DEFINED	false
+08005714	void boot_parse_hex_length(int * error)	USER_DEFINED	false
+080057e0	int boot_format_to_string(char * dest, char * format, ...)	USER_DEFINED	false
+08005820	void boot_platform_init(void)	USER_DEFINED	false
+0800583a	uint boot_chip_revision_id(void)	USER_DEFINED	false
+0800584c	byte boot_read_byte_at_index(byte * data, uint index)	USER_DEFINED	false
+08005850	uint boot_read_word_at_index(void * base, uint index)	USER_DEFINED	false
+08005856	L434_TM * boot_time_breakdown_utc(longlong * seconds)	USER_DEFINED	false
+08005866	void boot_DMA1_Channel1_trap(void)	USER_DEFINED	false
+08005868	void boot_bot_init(L434_BootMSC * dev)	USER_DEFINED	false
+080058ac	void boot_bot_reset(L434_BootMSC * dev)	USER_DEFINED	false
+080058cc	void boot_bot_deinit(L434_BootMSC * dev)	USER_DEFINED	false
+080058d8	void boot_bot_data_in(L434_BootMSC * dev, byte ep)	USER_DEFINED	false
+08005916	void boot_bot_data_out(L434_BootMSC * dev, byte ep)	USER_DEFINED	false
+08005950	void boot_bot_decode_cbw(L434_BootMSC * dev)	USER_DEFINED	false
+080059f4	void boot_bot_send_data(L434_BootMSC * dev, byte * buffer, uint length)	USER_DEFINED	false
+08005a30	void boot_bot_send_csw(L434_BootMSC * dev, byte status)	USER_DEFINED	false
+08005a70	void boot_bot_abort(L434_BootMSC * dev)	USER_DEFINED	false
+08005ab8	void boot_bot_clear_feature_complete(L434_BootMSC * dev, byte ep)	USER_DEFINED	false
+08005ae2	void boot_DMA1_Channel2_3_trap(void)	USER_DEFINED	false
+08005ae4	void boot_show_BLDR_and_init_image_info(void)	USER_DEFINED	false
+08005b18	int boot_verify_image_crc_and_stack(uint image)	USER_DEFINED	false
+08005b7e	void boot_erase_pages_and_reset_cursor(void)	USER_DEFINED	false
+08005ba0	void boot_program_blocks64(void * data, uint length)	USER_DEFINED	false
+08005bc8	int boot_request_pending(void)	USER_DEFINED	false
+08005bda	void boot_clear_request(void)	USER_DEFINED	false
+08005be4	void boot_transfer_to_application(void)	USER_DEFINED	false
+08005bfc	void boot_mark_request(void)	USER_DEFINED	false
+08005c3c	void boot_enable_syscfg_and_set_tick_priority(void)	USER_DEFINED	false
+08005c5c	L434_TM * boot_time_breakdown_core(L434_TM * dest, longlong seconds, int dst_status)	USER_DEFINED	false
+08005e1c	int boot_scsi_dispatch(L434_BootMSC * dev, byte lun, byte * cdb)	USER_DEFINED	false
+08005ea8	int boot_scsi_test_unit_ready(L434_BootMSC * dev, byte lun, byte * cdb)	USER_DEFINED	false
+08005efa	int boot_scsi_inquiry(L434_BootMSC * dev, byte lun, byte * cdb)	USER_DEFINED	false
+08005f4e	int boot_scsi_read_capacity10(L434_BootMSC * dev, byte lun, byte * cdb)	USER_DEFINED	false
+08005fbe	int boot_scsi_read_format_capacities(L434_BootMSC * dev, byte lun, byte * cdb)	USER_DEFINED	false
+08006042	int boot_scsi_mode_sense6(L434_BootMSC * dev, byte lun, byte * cdb)	USER_DEFINED	false
+0800607c	int boot_scsi_mode_sense10(L434_BootMSC * dev, byte lun, byte * cdb)	USER_DEFINED	false
+0800609e	int boot_scsi_request_sense(L434_BootMSC * dev, byte lun, byte * cdb)	USER_DEFINED	false
+0800611e	void boot_scsi_queue_sense(L434_BootMSC * dev, byte lun, byte key, byte asc)	USER_DEFINED	false
+08006158	int boot_scsi_no_data(L434_BootMSC * dev, byte lun, byte * cdb)	USER_DEFINED	false
+08006166	int boot_scsi_read10(L434_BootMSC * dev, byte lun, byte * cdb)	USER_DEFINED	false
+08006238	int boot_scsi_write10(L434_BootMSC * dev, byte lun, byte * cdb)	USER_DEFINED	false
+08006348	int boot_scsi_verify10(L434_BootMSC * dev, byte lun, byte * cdb)	USER_DEFINED	false
+08006384	int boot_scsi_check_range(L434_BootMSC * dev, byte lun, uint block, uint count)	USER_DEFINED	false
+080063aa	int boot_scsi_read_chunk(L434_BootMSC * dev, byte lun)	USER_DEFINED	false
+0800643a	int boot_scsi_write_chunk(L434_BootMSC * dev, byte lun)	USER_DEFINED	false
+080064de	void boot_DMA1_Channel4_5_6_7_trap(void)	USER_DEFINED	false
+080064e0	void boot_crc_clock_disable(void)	USER_DEFINED	false
+080064ec	uint boot_crc32_words(void * data, uint bytes)	USER_DEFINED	false
+0800655c	int boot_call_sram_entry(uint * dst, uint * src)	USER_DEFINED	false
+0800656c	void boot_eeprom_write_word_retry(uint * dst, uint value)	USER_DEFINED	false
+080065ba	void boot_eeprom_erase_word_retry(uint * dst)	USER_DEFINED	false
+080065fc	void boot_program_16_words_retry(uint * dst, uint * src)	USER_DEFINED	false
+08006648	void boot_flash_erase_retry(uint address)	USER_DEFINED	false
+080066b8	int boot_calendar_day_offset(int year, int month)	USER_DEFINED	false
+08006734	int boot_time_dst_unknown(L434_TM * tm)	USER_DEFINED	false
+0800673a	void boot_USART4_5_trap(void)	USER_DEFINED	false
+0800673c	int boot_flash_erase_pages(uint * request, uint * error_page)	USER_DEFINED	false
+080067a2	int boot_eeprom_unlock(void)	USER_DEFINED	false
+080067ba	int boot_eeprom_lock(void)	USER_DEFINED	false
+080067c8	int boot_eeprom_erase_word(uint * addr)	USER_DEFINED	false
+080067e8	int boot_eeprom_program(uint operation, uint * address, uint value)	USER_DEFINED	false
+0800684c	void boot_flash_begin_page_erase(uint address)	USER_DEFINED	false
+08006884	void boot_delay_ticks(uint ticks)	USER_DEFINED	false
+0800689c	int boot_flash_program_unlock(void)	USER_DEFINED	false
+080068c2	int boot_flash_program_lock(void)	USER_DEFINED	false
+080068d0	int boot_flash_wait_operation(uint timeout)	USER_DEFINED	false
+0800693e	void boot_flash_collect_errors(void)	USER_DEFINED	false
+08006a04	void boot_system_reset(void)	USER_DEFINED	true
+08006a16	void boot_main(void)	USER_DEFINED	false
+08006b70	void boot_enable_connection_event_and_usb(void)	USER_DEFINED	false
+08006cb8	byte * boot_usb_descriptor_device(int speed, ushort * length)	USER_DEFINED	false
+08006cc8	byte * boot_usb_descriptor_language(int speed, ushort * length)	USER_DEFINED	false
+08006cd0	byte * boot_usb_descriptor_product(int speed, ushort * length)	USER_DEFINED	false
+08006cf4	byte * boot_usb_descriptor_manufacturer(int speed, ushort * length)	USER_DEFINED	false
+08006d06	byte * boot_usb_descriptor_serial(int speed, ushort * length)	USER_DEFINED	false
+08006d26	byte * boot_usb_descriptor_configuration(int speed, ushort * length)	USER_DEFINED	false
+08006d46	byte * boot_usb_descriptor_interface(int speed, ushort * length)	USER_DEFINED	false
+08006d90	void boot_HardFault_handler(void)	USER_DEFINED	false
+08006db8	void boot_SysTick_handler(void)	USER_DEFINED	false
+08006dc0	void boot_EXTI0_1_handler(void)	USER_DEFINED	false
+08006dce	void boot_PVD_handler(void)	USER_DEFINED	false
+08006dde	void boot_RTC_handler(void)	USER_DEFINED	false
+08006e02	void boot_LPTIM1_empty(void)	USER_DEFINED	false
+08006e04	void boot_USB_handler(void)	USER_DEFINED	false
+08006e12	void boot_ADC1_COMP_handler(void)	USER_DEFINED	false
+08006e3c	void boot_increment_tick(void)	USER_DEFINED	false
+08006e4c	void boot_clock_reset_and_vtor(void)	USER_DEFINED	false
+08006f2e	void boot_TIM2_trap(void)	USER_DEFINED	false
+08006f30	int boot_usb_storage_init(byte lun)	USER_DEFINED	false
+08006f3a	int boot_usb_storage_capacity(byte lun, uint * blocks, ushort * size)	USER_DEFINED	false
+08006f54	int boot_usb_storage_ready(byte lun)	USER_DEFINED	false
+08006f58	int boot_usb_storage_write_protected(byte lun)	USER_DEFINED	false
+08006f5c	int boot_usb_storage_read(byte lun, byte * data, uint block, ushort count)	USER_DEFINED	false
+08006f6c	int boot_usb_storage_write(byte lun, byte * data, uint block, ushort count)	USER_DEFINED	false
+08006f7c	int boot_usb_storage_max_lun(void)	USER_DEFINED	false
+08006fc0	uint * boot_zero_ram_ranges(uint * table)	USER_DEFINED	false
+08006ffc	uint * boot_copy_ram_ranges(uint * table)	USER_DEFINED	false
+0800702c	void boot_init_ram_sections(void)	USER_DEFINED	false
+0800709c	void boot_runtime_start(void)	USER_DEFINED	false
+080070ba	int boot_should_init_ram(void)	USER_DEFINED	false
+080070be	void boot_runtime_exit(void)	USER_DEFINED	false
+080070c6	void boot_TIM3_trap(void)	USER_DEFINED	false
+080070c8	void boot_runtime_exit_loop(void)	USER_DEFINED	false
+080070d2	void boot_TIM6_DAC_trap(void)	USER_DEFINED	false
+080070d4	void boot_setup_psp(void)	USER_DEFINED	false
+080070f0	void boot_Reset(void)	USER_DEFINED	false
+08007118	void boot_TIM7_trap(void)	USER_DEFINED	false
+0800711a	void boot_TIM21_trap(void)	USER_DEFINED	false
+0800711c	void boot_I2C3_trap(void)	USER_DEFINED	false
+0800711e	void boot_TIM22_trap(void)	USER_DEFINED	false
+08007120	void boot_I2C1_trap(void)	USER_DEFINED	false
+08007122	void boot_I2C2_trap(void)	USER_DEFINED	false
+08007124	void boot_SPI1_trap(void)	USER_DEFINED	false
+08007126	void boot_SPI2_trap(void)	USER_DEFINED	false
+08007128	void boot_USART1_trap(void)	USER_DEFINED	false
+0800712a	void boot_USART2_trap(void)	USER_DEFINED	false
+0800712c	void boot_LPUART1_shared_trap(void)	USER_DEFINED	false
+0800712e	void boot_LCD_trap(void)	USER_DEFINED	false
+08007130	int boot_ram_program_16_words(uint * dst, uint * src)	USER_DEFINED	false
+08007184	void boot_ram_collect_flash_errors(void)	USER_DEFINED	false
+0800722c	int boot_ram_wait_flash(uint timeout)	USER_DEFINED	false
+080180c0	void pdf_empty_hook(void)	USER_DEFINED	false
+080180c2	void pdf_init_page_geometry(uint * size_out, uint mode)	USER_DEFINED	false
+08018150	void pdf_draw_conditional_alarm_stamp(void)	USER_DEFINED	false
+08018188	void pdf_render_report_number(void)	USER_DEFINED	false
+08018238	void pdf_render_page_count(uint page, uint total)	USER_DEFINED	false
+08018350	void pdf_draw_heading(uint size, char * text, uint limit)	USER_DEFINED	false
+080183e0	void pdf_render_info_fields(void)	USER_DEFINED	false
+080185bc	void pdf_render_device_details(void)	USER_DEFINED	false
+08018ae0	void pdf_render_alarm_zone_table(void)	USER_DEFINED	false
+08019314	void pdf_render_kinetic_temperature_summary(void)	USER_DEFINED	false
+08019828	void pdf_render_temperature_statistics(void)	USER_DEFINED	false
+08019d18	void pdf_render_plot_and_diagnostics(void)	USER_DEFINED	false
+0801a0d8	int pdf_plot_axes_and_guides(uint start_time, uint end_time, void * layout)	USER_DEFINED	false
+0801a544	int pdf_plot_next_sample(L434_PlotPoint * point, uint * first)	USER_DEFINED	false
+0801a5dc	int pdf_plot_begin_series(L434_PlotPoint * point, void * layout)	USER_DEFINED	false
+0801a638	int pdf_plot_continue_series(L434_PlotPoint * point, void * layout)	USER_DEFINED	false
+0801a684	int pdf_plot_end_series(L434_PlotPoint * point, void * layout)	USER_DEFINED	false
+0801a6d8	void pdf_plot_check_empty(void)	USER_DEFINED	false
+0801a700	void pdf_text_empty_hook(void)	USER_DEFINED	false
+0801a702	void pdf_info_line(uint row, float y, char * text, uint limit)	USER_DEFINED	false
+0801a748	void pdf_info_cell(uint index, float y, char * text, uint limit)	USER_DEFINED	false
+0801a7d4	void pdf_table_cell(int use_hex, uint layout, uint index, float y, char * text, uint limit)	USER_DEFINED	false
+0801a8f8	float pdf_plot_map_x(uint index, float width, float left)	USER_DEFINED	false
+0801a940	float pdf_plot_map_y(float value, float offset, float height, float base)	USER_DEFINED	false
+0801a98c	void pdf_path_begin(float width, char * dash)	USER_DEFINED	false
+0801a9b4	void pdf_path_start_point(float x, float y)	USER_DEFINED	false
+0801aa00	void pdf_path_line_to(float x, float y)	USER_DEFINED	false
+0801aa38	void pdf_path_line_and_move(float x, float y)	USER_DEFINED	false
+0801aa76	void pdf_path_close_stroke(void)	USER_DEFINED	false
+0801aac0	void pdf_draw_alarm_stamp(float x, float y, int status)	USER_DEFINED	false
+0801b080	void pdf_begin_text(float x, float y, int emphasis, uint size)	USER_DEFINED	false
+0801b0f8	void pdf_show_text(int use_hex, char * text, uint limit)	USER_DEFINED	false
+0801b12c	void pdf_end_text(int emphasis)	USER_DEFINED	false
+0801b16c	void pdf_draw_text(int use_hex, float x, float y, int emphasis, uint size, char * text, uint limit)	USER_DEFINED	false
+0801b194	void pdf_draw_line(float width, float x1, float y1, float x2, float y2)	USER_DEFINED	false
+0801b1f8	void pdf_draw_dashed_line(float width, float x1, float y1, float x2, float y2, char * dash)	USER_DEFINED	false
+0801b25c	void pdf_draw_rectangle(float stroke, float x, float y, float width, float height)	USER_DEFINED	false
+0801b304	void mem_fill_bytes(void * dst, uint count, int value)	USER_DEFINED	false
+0801b324	void mem_zero_aligned(void * dst, uint count)	USER_DEFINED	false
+0801b328	void mem_fill_aligned(void * dst, uint count, int value)	USER_DEFINED	false
+0801b362	float f32_add(float x, float y)	USER_DEFINED	false
+0801b3d2	float f32_sub(float x, float y)	USER_DEFINED	false
+0801b482	void append_byte_advance_cursor(uchar * * cursor, uint value)	USER_DEFINED	false
+0801b48c	uint f32_trunc_u32_sat(float x)	USER_DEFINED	false
+0801b4b2	void app_NonMaskableInt_trap(void)	USER_DEFINED	false
+0801b4b4	void pdf_set_recovery_flag(void)	USER_DEFINED	false
+0801b4bc	uint pdf_prepare_usb_report(void)	USER_DEFINED	false
+0801b4fe	void pdf_reset_stream_cache(void)	USER_DEFINED	false
+0801b516	int pdf_read_report_sector(uint sector, byte * dst)	USER_DEFINED	false
+0801b6ac	int pdf_format_filename(int mode, char * dst)	USER_DEFINED	false
+0801b89c	void pdf_emit_string(char * text)	USER_DEFINED	false
+0801b8b4	void pdf_emit_hex_text(char * text, uint limit)	USER_DEFINED	false
+0801b944	uint string_append_limited(char * src, char * dst, uint offset, uint limit)	USER_DEFINED	false
+0801b974	uint pdf_build_report_stream(uint sector, uint mode)	USER_DEFINED	false
+0801cf44	void pdf_prepare_report_context(void)	USER_DEFINED	false
+0801d3c8	uint pdf_write_cache_window(byte * src, uint size)	USER_DEFINED	false
+0801d49c	void pdf_buffer_output(byte * src, uint size)	USER_DEFINED	false
+0801d4de	void pdf_update_crc_and_position(byte * src, uint size)	USER_DEFINED	false
+0801d522	uint append_utf16_bounded(byte * src, byte * dst, uint offset, uint max_bytes)	USER_DEFINED	false
+0801d55a	uint pdf_begin_object(uint number)	USER_DEFINED	false
+0801d58a	void pdf_end_object(void)	USER_DEFINED	false
+0801d5bc	uint pdf_begin_stream(uint number)	USER_DEFINED	false
+0801d60c	void pdf_emit_bytes(byte * src, uint length)	USER_DEFINED	false
+0801d624	void pdf_end_stream(void)	USER_DEFINED	false
+0801d64e	void pdf_write_xref_entry(uint offset)	USER_DEFINED	false
+0801d670	void pdf_prepare_stream_output(uint object)	USER_DEFINED	false
+0801d6a8	uint pdf_stream_header_size(uint number)	USER_DEFINED	false
+0801d6d8	void pdf_write_stream_length_objects(uint offset)	USER_DEFINED	false
+0801d7f0	uint pdf_stream_trailer_size(void)	USER_DEFINED	false
+0801d7f4	int format_to_string(char * dest, char * format, ...)	USER_DEFINED	false
+0801d834	float f32_mul(float x, float y)	USER_DEFINED	false
+0801d8e4	float u32_to_f32(uint x)	USER_DEFINED	false
+0801d904	uint string_length(char * s)	USER_DEFINED	false
+0801d93e	ulonglong signed_divmod(int dividend, int divisor)	USER_DEFINED	false
+0801d944	ulonglong unsigned_divmod(uint dividend, uint divisor)	USER_DEFINED	false
+0801d9f2	void app_SVCall_trap(void)	USER_DEFINED	false
+0801d9f4	longlong time_zone_offset_seconds(uint epoch)	USER_DEFINED	false
+0801dbc4	uint format_localized_float(float value, char * dst, uint capacity)	USER_DEFINED	false
+0801dc10	void time_format_compact(uint epoch, int offset, char * dst)	USER_DEFINED	false
+0801dc3c	void time_format_pdf_date(uint epoch, int offset, char * dst)	USER_DEFINED	false
+0801dca4	void time_format_clock(uint epoch, int offset, char * dst)	USER_DEFINED	false
+0801dd04	void time_format_iso8601(uint epoch, int offset, char * dst)	USER_DEFINED	false
+0801dd74	void time_format_offset(int iso, int seconds, char * dst)	USER_DEFINED	false
+0801de1c	void time_format_duration(int duration, char * dst)	USER_DEFINED	false
+0801dfc0	void time_format_calendar(uint epoch, int offset, char * dst)	USER_DEFINED	false
+0801e130	uint calendar_rule_day(uint occurrence, uint weekday, uint month, uint year)	USER_DEFINED	false
+0801e18a	uint calendar_weekday(uint day, uint month, int year)	USER_DEFINED	false
+0801e268	void state_load(void)	USER_DEFINED	false
+0801e27e	void state_reset_with_rtc(void)	USER_DEFINED	false
+0801e2ce	int state_check(void)	USER_DEFINED	false
+0801e308	void state_snapshot_with_diagnostics(uint * snapshot, void * diagnostics, uint first_word)	USER_DEFINED	false
+0801e33a	void state_update_word_and_crc(uint * address, uint value)	USER_DEFINED	false
+0801e404	void state_checkpoint_changed_words(void)	USER_DEFINED	false
+0801e4ec	void stats_update_sample_counters(uint sample, uint timestamp)	USER_DEFINED	false
+0801e5c8	void stats_update_zone_durations(uint sample, uint timestamp)	USER_DEFINED	false
+0801e6e4	void stats_check_mkt_alarm(void)	USER_DEFINED	false
+0801e780	void stats_check_elapsed_limit(void)	USER_DEFINED	false
+0801e7ba	float stats_mkt_temperature(int convert_unit, uint count)	USER_DEFINED	false
+0801e7e4	int sample_classify_range(uint sample)	USER_DEFINED	false
+0801e848	float sample10_to_display_unit(uint code)	USER_DEFINED	false
+0801e85a	float sample10_float_to_selected_unit(float tenths)	USER_DEFINED	false
+0801e874	void state_init_template(void)	USER_DEFINED	false
+0801e92c	void state_latch_first_fault_time(void)	USER_DEFINED	false
+0801e95c	void state_restore_from_eeprom(void)	USER_DEFINED	false
+0801ea84	void stats_replay_log_since_checkpoint(void)	USER_DEFINED	false
+0801eaf2	uint state_read_word_11c(void)	USER_DEFINED	false
+0801eb00	void stats_init_zone_limits(void)	USER_DEFINED	false
+0801eb94	void stats_add_mkt_sample(uint tenths)	USER_DEFINED	false
+0801ebd2	void stats_store_mkt_sum(void)	USER_DEFINED	false
+0801ec34	float kelvin_to_selected_unit(float kelvin)	USER_DEFINED	false
+0801ec8c	longlong round_to_thousandths(double value)	USER_DEFINED	false
+0801ecae	double thousandths_to_f64(longlong value)	USER_DEFINED	false
+0801ecc4	void accumulate_threshold_durations(uint * config, uint * state)	USER_DEFINED	false
+0801f09a	void sync_three_counter_maxima(uint * state)	USER_DEFINED	false
+0801f0c8	void update_threshold_durations(uint * config, uint * state)	USER_DEFINED	false
+0801f0d0	int i64_ge(longlong x, longlong y)	USER_DEFINED	false
+0801f0e2	int i64_le(longlong x, longlong y)	USER_DEFINED	false
+0801f0f4	uint mul32_low(uint x, uint y)	USER_DEFINED	false
+0801f0fa	int u32_ge(uint x, uint y)	USER_DEFINED	false
+0801f106	void app_PendSV_trap(void)	USER_DEFINED	false
+0801f108	double i64_to_f64(longlong x)	USER_DEFINED	false
+0801f122	double u64_to_f64(ulonglong x)	USER_DEFINED	false
+0801f124	double u64_to_f64_after_test(ulonglong x)	USER_DEFINED	false
+0801f15c	double u32_to_f64_entry(uint x)	USER_DEFINED	false
+0801f15e	double u32_to_f64(uint x)	USER_DEFINED	false
+0801f17c	double i32_to_f64(int x)	USER_DEFINED	false
+0801f190	double mkt_accumulate(double temperature, double sum, double energy)	USER_DEFINED	false
+0801f1ac	double mkt_finish_offset(uint count, double sum, double energy, double offset)	USER_DEFINED	false
+0801f1f6	double mkt_finish(uint count, double sum, double energy)	USER_DEFINED	false
+0801f214	double round_decimal_places(double value, int places)	USER_DEFINED	false
+0801f296	double stats_add_value(double value, double sum)	USER_DEFINED	false
+0801f2aa	double stats_mean(uint count, double sum)	USER_DEFINED	false
+0801f2c2	double mkt_accumulate_offset(double temperature, double sum, double energy, double offset)	USER_DEFINED	false
+0801f314	float f64_to_f32(double x)	USER_DEFINED	false
+0801f376	float f32_div(float x, float y)	USER_DEFINED	false
+0801f41a	void app_WWDG_trap(void)	USER_DEFINED	false
+0801f41c	L434_LogPage * log_page_address(uint index)	USER_DEFINED	false
+0801f424	void log_append_sample_to_page(ushort sample, uint timestamp)	USER_DEFINED	false
+0801f51e	int log_check_page_limit(void)	USER_DEFINED	false
+0801f536	void log_init_pages(void)	USER_DEFINED	false
+0801f58e	ushort log_get_page_index(void)	USER_DEFINED	false
+0801f594	ushort log_get_pending_count(void)	USER_DEFINED	false
+0801f59a	void log_scan_pages(void)	USER_DEFINED	false
+0801f628	int log_iterate_sample(int restart, ushort * sample, uint * timestamp)	USER_DEFINED	false
+0801f788	int log_read_last_entry(ushort * sample, uint * timestamp)	USER_DEFINED	false
+0801f85c	void log_finalize_partial_page(ushort close_code)	USER_DEFINED	false
+0801f950	void log_clear_page_buffer(void)	USER_DEFINED	false
+0801f998	void plot_copy_point_and_compare(void * series, void * point, void * previous)	USER_DEFINED	false
+0801f9cc	void plot_dispatch_series_point(void * series, void * points, uint * index, uint mode, void * last_point)	USER_DEFINED	false
+0801fa6a	int plot_run_callbacks(void * series)	USER_DEFINED	false
+0801fd24	void f32_reverse_compare_flags(float x, float y)	USER_DEFINED	false
+0801fd4c	double f32_to_f64(float x)	USER_DEFINED	false
+0801fd7e	void app_FLASH_trap(void)	USER_DEFINED	false
+0801fd80	void diagnostic_load_or_init(void)	USER_DEFINED	false
+0801fd9c	void diagnostic_record(uint event_code, uint detail)	USER_DEFINED	false
+0801fe9c	void diagnostic_display_first_error(void)	USER_DEFINED	false
+0801fed2	void diagnostic_init(void)	USER_DEFINED	false
+0801ff38	uint diagnostic_get_timestamp(void)	USER_DEFINED	false
+0801ff52	uint diagnostic_get_code(void)	USER_DEFINED	false
+0801ff6a	uint diagnostic_has_code(uint event_code)	USER_DEFINED	false
+0801ff96	uint diagnostic_get_count(uint event_code)	USER_DEFINED	false
+0801ffdc	void eeprom_write_changed_word(uint * address, uint value)	USER_DEFINED	false
+08020004	void eeprom_write_word_with_retry(uint * address, uint value)	USER_DEFINED	false
+08020054	void flash_write_word_with_retry(uint * dst, uint value)	USER_DEFINED	false
+080200b4	void flash_erase_with_retry(uint address)	USER_DEFINED	false
+08020128	void mem_copy_aligned(void * dst, void * src, uint count)	USER_DEFINED	false
+0802015c	void mem_copy_bytes(void * dst, void * src, uint count)	USER_DEFINED	false
+08020176	void app_RCC_CRS_trap(void)	USER_DEFINED	false
+08020178	void app_crc_clock_disable(void)	USER_DEFINED	false
+08020184	uint crc_initial_ones(void)	USER_DEFINED	false
+0802018a	uint crc_final_complement(uint crc)	USER_DEFINED	false
+08020194	uint crc_update_bytes(byte * data, uint size, uint seed)	USER_DEFINED	false
+08020238	uint crc32_words(void * data, uint bytes)	USER_DEFINED	false
+080202a8	byte read_byte_at_index(byte * data, uint index)	USER_DEFINED	false
+080202ac	uint read_word_at_index(void * base, uint index)	USER_DEFINED	false
+080202b2	void write_word_at_index(void * base, uint index, uint value)	USER_DEFINED	false
+080202b8	void usb_select_media(void)	USER_DEFINED	false
+0802039a	void usb_mark_disconnected(void)	USER_DEFINED	false
+080203a2	int usb_check_disconnect_latch(void)	USER_DEFINED	false
+080203b6	void usb_set_report_pending(void)	USER_DEFINED	false
+080203be	void usb_read_blocks(byte * data, uint block, ushort count)	USER_DEFINED	false
+080203f8	void usb_write_blocks(byte * data, uint block, ushort count)	USER_DEFINED	false
+08020428	void usb_render_autorun_or_url(byte * dst, int kind)	USER_DEFINED	false
+08020524	void usb_read_fat_sector(byte * buffer, uint lba)	USER_DEFINED	false
+08020624	void usb_dispatch_config_sector(byte * buffer, uint lba)	USER_DEFINED	false
+08020638	void fat_build_mbr(byte * sector)	USER_DEFINED	false
+08020662	void fat_build_boot_sector(byte * sector)	USER_DEFINED	false
+080206ac	void fat_render_device_info(uint sector, char * dst)	USER_DEFINED	false
+080208d8	void fat_read_response_sector(uint sector, byte * dst)	USER_DEFINED	false
+08020908	void fat_build_allocation_table(byte * dst)	USER_DEFINED	false
+08020a14	void fat_build_root_directory(byte * sector)	USER_DEFINED	false
+08020da8	void fat_stamp_entry(byte * entry, int mode)	USER_DEFINED	false
+08020e20	void usb_read_iso_sector(byte * buffer, uint lba)	USER_DEFINED	false
+08020f10	void iso_build_primary_volume_descriptor(byte * sector)	USER_DEFINED	false
+08020f84	void iso_build_supplementary_descriptor(byte * sector)	USER_DEFINED	false
+08021040	void iso_volume_descriptor_terminator(byte * dst)	USER_DEFINED	false
+08021054	void iso_build_primary_root_directory(byte * dst)	USER_DEFINED	false
+0802128c	void iso_build_supplementary_root_directory(byte * dst)	USER_DEFINED	false
+0802136a	void iso_recording_time7(byte * dst)	USER_DEFINED	false
+08021394	void iso_volume_time17(char * dst)	USER_DEFINED	false
+080213dc	int format_engine(void * emit, void * stream, char * format, void * arguments, int mode)	USER_DEFINED	false
+0802208a	void format_integer(int * state, int spec)	USER_DEFINED	false
+080221aa	double f64_scale_pow10(double value, uint exponent)	USER_DEFINED	false
+080221f8	int format_emit_char(void * callback, void * state, int ch)	USER_DEFINED	false
+0802221a	int format_emit_span(void * callback, void * state, char * src, uint length)	USER_DEFINED	false
+08022250	void div32_zero_hook(void)	USER_DEFINED	false
+08022252	void app_EXTI2_3_trap(void)	USER_DEFINED	false
+08022254	ulonglong mul64_low(ulonglong x, ulonglong y)	USER_DEFINED	false
+08022286	L434_TM * time_breakdown_utc(longlong * seconds)	USER_DEFINED	false
+08022296	void app_EXTI4_15_trap(void)	USER_DEFINED	false
+08022298	longlong time_compose_seconds(L434_TM * tm)	USER_DEFINED	false
+080223c0	int format_decimal_checked(double value, char * dst, uint capacity, uint digits)	USER_DEFINED	false
+08022538	double kelvin_to_fahrenheit(int mode, double kelvin)	USER_DEFINED	false
+08022550	double kelvin_to_celsius(int mode, double kelvin)	USER_DEFINED	false
+08022568	double ntc_resistance_to_kelvin(double ohms, double * coeff)	USER_DEFINED	false
+080225f0	double kelvin_offset_for_mode(int mode)	USER_DEFINED	false
+08022620	uint time_strftime(char * dst, uint capacity, char * format, L434_TM * tm)	USER_DEFINED	false
+0802263e	void app_TSC_trap(void)	USER_DEFINED	false
+08022640	longlong rtc_read_time(longlong * seconds_out)	USER_DEFINED	false
+08022676	int rtc_poll_calendar_change(void)	USER_DEFINED	false
+080226a0	void rtc_decode_calendar(L434_TM * tm)	USER_DEFINED	false
+0802273c	void rtc_init_and_check_time(void)	USER_DEFINED	false
+08022808	void rtc_set_from_epoch(uint seconds)	USER_DEFINED	false
+080228f4	uint decimal_to_packed_bcd(uint decimal)	USER_DEFINED	false
+08022906	void rtc_reconfigure_after_event_40(void)	USER_DEFINED	false
+0802296c	void rtc_wait_for_register_sync(void)	USER_DEFINED	false
+080229dc	void app_core_set_exception_priority(int irq, uint priority)	USER_DEFINED	false
+08022a22	void event_init_hardware_and_flags(void)	USER_DEFINED	false
+08022bb0	int app_power_enable_backup_access(void)	USER_DEFINED	false
+08022bf4	int app_systick_init_1ms(uint priority)	USER_DEFINED	false
+08022c38	void app_clock_setup(void)	USER_DEFINED	false
+08022d30	int app_read_connection_flag(void)	USER_DEFINED	false
+08022d64	void usb_start_session_if_connected(int option)	USER_DEFINED	false
+08022e50	void usb_shutdown_active_session(void)	USER_DEFINED	false
+08022ecc	void event_handle_usb_connection_change(void)	USER_DEFINED	false
+08022f08	void usb_shutdown_if_disconnected(void)	USER_DEFINED	false
+08022f38	void event_configure_mask(uint mask)	USER_DEFINED	false
+08022fd6	int event_test_and_clear(uint mask)	USER_DEFINED	false
+08022ff0	void irq_guard_enter(void)	USER_DEFINED	false
+08023010	void irq_guard_leave(void)	USER_DEFINED	false
+08023054	void fatal_error_loop(void)	USER_DEFINED	true
+08023080	void event_disable_mask_bits(uint mask)	USER_DEFINED	false
+08023090	void event_handle_button_edge(void)	USER_DEFINED	false
+080230e4	void event_handle_button_timeout(void)	USER_DEFINED	false
+0802311c	void rtc_handle_periodic_wakeup(void)	USER_DEFINED	false
+08023148	void rtc_handle_alarms(void)	USER_DEFINED	false
+080231c0	void event_post_fault_40(void)	USER_DEFINED	false
+08023208	void app_pvd_empty_callback(void)	USER_DEFINED	false
+0802320a	uint event_read_flags(void)	USER_DEFINED	false
+08023210	void event_enable_mask_bits(uint mask)	USER_DEFINED	false
+08023230	void rtc_configure_wakeup(uint period)	USER_DEFINED	false
+080232d4	void rtc_schedule_alarm_after_seconds(uint seconds)	USER_DEFINED	false
+080233b0	void state_checkpoint_remaining_time(void)	USER_DEFINED	false
+080233dc	void state_checkpoint_timestamp(void)	USER_DEFINED	false
+080233fe	void event_trigger_exti21(void)	USER_DEFINED	false
+0802341c	int power_read_pvdo(void)	USER_DEFINED	false
+08023440	void rtc_reconfigure_clocks(void)	USER_DEFINED	false
+08023538	int f64_trunc_i32_sat(double x)	USER_DEFINED	false
+0802355c	uint f64_trunc_u32_sat(double x)	USER_DEFINED	false
+08023560	uint f64_magnitude_u32_core(uint low, uint high, uint doubled_high)	USER_DEFINED	false
+0802358a	double f64_div(double x, double y)	USER_DEFINED	false
+0802364c	double f64_mul(double x, double y)	USER_DEFINED	false
+080237d0	longlong f32_trunc_i64_sat(float x)	USER_DEFINED	false
+080237fc	void profile_init_if_invalid(void)	USER_DEFINED	false
+0802382a	int profile_check_crc(void)	USER_DEFINED	false
+0802385e	int profile_validate_and_store_part(void * data, uint part)	USER_DEFINED	false
+080238e8	void profile_write_part(void * data, uint part)	USER_DEFINED	false
+08023998	void erase_profile_region(uint region)	USER_DEFINED	false
+080239fc	void f32_compare_flags(float x, float y)	USER_DEFINED	false
+08023a22	void app_DMA1_Channel1_trap(void)	USER_DEFINED	false
+08023a24	longlong f64_trunc_i64_sat(double x)	USER_DEFINED	false
+08023a50	ulonglong f64_trunc_u64_sat(double x)	USER_DEFINED	false
+08023a54	ulonglong f64_magnitude_u64_core(uint low, uint doubled_high)	USER_DEFINED	false
+08023aa4	void f64_reverse_compare_flags(double x, double y)	USER_DEFINED	false
+08023ad6	void app_DMA1_Channel2_3_trap(void)	USER_DEFINED	false
+08023ad8	double f64_log_core(double x, int decimal)	USER_DEFINED	false
+08023e34	double f64_ln(double x)	USER_DEFINED	false
+08023e3e	double f64_add(double x, double y)	USER_DEFINED	false
+08023f04	double f64_sub(double x, double y)	USER_DEFINED	false
+08023ff2	void app_DMA1_Channel4_5_6_7_trap(void)	USER_DEFINED	false
+08023ff4	double f64_exp(double x)	USER_DEFINED	false
+0802401c	void app_lcd_init(void)	USER_DEFINED	false
+0802409c	void lcd_clear_all(void)	USER_DEFINED	false
+080240b6	void lcd_clear_keep_status_battery(void)	USER_DEFINED	false
+080240e0	void lcd_clear_digits(void)	USER_DEFINED	false
+0802412c	void lcd_draw_character(uchar ascii, uint position)	USER_DEFINED	false
+08024534	void lcd_show_text4(char * text)	USER_DEFINED	false
+0802455c	void lcd_show_error_code(uint code)	USER_DEFINED	false
+08024588	void lcd_draw_number(int value, uint decimals)	USER_DEFINED	false
+08024640	void lcd_set_symbol(uint symbol)	USER_DEFINED	false
+080246f8	void lcd_clear_symbol(uint symbol)	USER_DEFINED	false
+08024794	void lcd_request_update(void)	USER_DEFINED	false
+080247b8	void lcd_show_fault_pc_bits(uint stacked_pc)	USER_DEFINED	false
+08024892	void lcd_wait_update_idle(void)	USER_DEFINED	false
+080248f0	int flash_erase_pages(uint * request, uint * error_page)	USER_DEFINED	false
+08024956	int eeprom_unlock(void)	USER_DEFINED	false
+0802496e	int eeprom_lock(void)	USER_DEFINED	false
+0802497c	int eeprom_program(uint operation, uint * address, uint value)	USER_DEFINED	false
+080249e0	void flash_begin_page_erase(uint address)	USER_DEFINED	false
+08024a18	void delay_ticks(uint ticks)	USER_DEFINED	false
+08024a30	int flash_program_operation(uint operation, uint * address, uint value)	USER_DEFINED	false
+08024a62	int flash_program_unlock(void)	USER_DEFINED	false
+08024a88	int flash_program_lock(void)	USER_DEFINED	false
+08024a96	int flash_wait_operation(uint timeout)	USER_DEFINED	false
+08024b08	void app_flash_collect_errors(void)	USER_DEFINED	false
+08024bd0	void config_parser_init(void)	USER_DEFINED	false
+08024bf4	void config_parse(byte * data, uint length)	USER_DEFINED	false
+080250d8	byte * usb_response_data(void)	USER_DEFINED	false
+080250e8	uint usb_response_size(void)	USER_DEFINED	false
+08025100	int usb_frame_matches(uint tag, uint length)	USER_DEFINED	false
+0802514c	int usb_frame_payload_matches(uint tag, byte * expected, uint length)	USER_DEFINED	false
+08025194	void usb_check_block_crc(int * error)	USER_DEFINED	false
+08025218	void usb_classify_frame(uint * tag, int * error)	USER_DEFINED	false
+080252f2	void usb_check_block_framing(int * error)	USER_DEFINED	false
+08025340	void usb_parse_block_length(int * error)	USER_DEFINED	false
+08025388	void usb_apply_rtc_frame(void)	USER_DEFINED	false
+08025438	char * string_find_substring(char * haystack, char * needle)	USER_DEFINED	false
+08025466	void app_USART4_5_trap(void)	USER_DEFINED	false
+08025468	void app_platform_init(void)	USER_DEFINED	false
+08025482	uint chip_revision_id(void)	USER_DEFINED	false
+08025494	void app_gpio_setup(void)	USER_DEFINED	false
+0802566c	void app_usb_drive_ph1_low(void)	USER_DEFINED	false
+08025694	void app_usb_drive_ph1_high(void)	USER_DEFINED	false
+080256d8	int device_info_lse_constant_one(void)	USER_DEFINED	false
+080256dc	void device_info_lse_noop(void)	USER_DEFINED	false
+080256de	void app_TIM2_trap(void)	USER_DEFINED	false
+080256e0	char * string_find_char(char * s, int ch)	USER_DEFINED	false
+080256f2	void app_TIM3_trap(void)	USER_DEFINED	false
+080256f4	int constraint_report_range(char * message)	USER_DEFINED	false
+0802573c	byte * memchr_bytes(byte * src, byte target, uint n)	USER_DEFINED	false
+08025752	longlong i64_divmod(longlong dividend, longlong divisor)	USER_DEFINED	false
+08025790	ulonglong u64_divmod(ulonglong dividend, ulonglong divisor)	USER_DEFINED	false
+080257fa	void app_TIM6_DAC_trap(void)	USER_DEFINED	false
+080257fc	L434_TM * time_breakdown_core(L434_TM * dest, longlong seconds, int dst_status)	USER_DEFINED	false
+080259bc	int calendar_day_offset(int year, int month)	USER_DEFINED	false
+08025a38	int time_local_offset_zero(void)	USER_DEFINED	false
+08025a3c	void * memset_bytes(void * dst, int value, uint count)	USER_DEFINED	false
+08025a50	void f64_compare_flags(double x, double y)	USER_DEFINED	false
+08025a82	void app_TIM7_trap(void)	USER_DEFINED	false
+08025a84	int * time_get_locale(void)	USER_DEFINED	false
+08025a8c	uint time_strftime_locale(char * dst, uint capacity, char * format, L434_TM * tm, int * locale)	USER_DEFINED	false
+08025b76	void app_TIM21_trap(void)	USER_DEFINED	false
+08025b78	uint get_tick_count(void)	USER_DEFINED	false
+08025b84	uint decimal_to_bcd(uint decimal)	USER_DEFINED	false
+08025b9c	void app_power_enable_voltage_detector(void)	USER_DEFINED	false
+08025ba8	void power_enter_deep_sleep(uint mode, uint use_wfi)	USER_DEFINED	false
+08025be4	void app_nvic_enable(int irq)	USER_DEFINED	false
+08025bf2	void app_nvic_disable(int irq)	USER_DEFINED	false
+08025c00	void app_nvic_set_priority(int irq, uint priority)	USER_DEFINED	false
+08025c46	void app_system_reset(void)	USER_DEFINED	true
+08025c58	void app_hal_set_priority(int irq, uint priority)	USER_DEFINED	false
+08025c60	void app_hal_enable_irq(int irq)	USER_DEFINED	false
+08025c68	void app_hal_disable_irq(int irq)	USER_DEFINED	false
+08025c70	void app_request_reset(void)	USER_DEFINED	false
+08025c90	int app_rcc_config_peripheral_clocks(L434_PeriphClock * cfg)	USER_DEFINED	false
+08025e60	void app_rcc_enable_lse_css(void)	USER_DEFINED	false
+08025e6e	void app_rcc_disable_lse_css_and_irq(void)	USER_DEFINED	false
+08025e88	void app_crs_config_sync(L434_CrsConfig * cfg)	USER_DEFINED	false
+08025ee8	int app_rcc_config_oscillators(L434_Osc * cfg)	USER_DEFINED	false
+080263a8	int app_rcc_config_clocks(L434_Clock * cfg, uint latency)	USER_DEFINED	false
+08026524	uint app_rcc_sysclk_hz(void)	USER_DEFINED	false
+080265b4	int app_set_msi_flash_latency(uint range)	USER_DEFINED	false
+0802663c	void device_record_init(void)	USER_DEFINED	false
+08026658	int device_record_check(void)	USER_DEFINED	false
+08026682	void device_record_update_word_crc(uint * field, uint value)	USER_DEFINED	false
+080266e4	int device_record_check_and_merge(void * record)	USER_DEFINED	false
+08026714	void device_record_refresh_usb_fields(void)	USER_DEFINED	false
+08026826	void state_check_slot_index(void)	USER_DEFINED	false
+0802684c	void device_record_check_complemented_index(void)	USER_DEFINED	false
+080268c0	void device_record_seed_from_template(void)	USER_DEFINED	false
+080269b0	void device_record_merge_fields(void * record)	USER_DEFINED	false
+08026a68	void app_usb_start_device_stack(void)	USER_DEFINED	false
+08026a8e	void app_usb_deinit_and_reset(void)	USER_DEFINED	false
+08026ad0	ulonglong f32_trunc_u64_sat(float x)	USER_DEFINED	false
+08026ad4	ulonglong f32_magnitude_u64_core(uint raw, uint unused, uint doubled)	USER_DEFINED	false
+08026b0c	double f64_exp_scaled(double x, double scale, int exponent)	USER_DEFINED	false
+08026eac	void app_verify_own_crc(void)	USER_DEFINED	false
+08026eea	void app_mark_boot_request(void)	USER_DEFINED	false
+08026f14	void app_enable_syscfg_and_set_tick_priority(void)	USER_DEFINED	false
+08026f34	void app_gpio_init(L434_GpioPort * port, L434_GpioConfig * cfg)	USER_DEFINED	false
+080270bc	void gpio_write_mask(L434_GpioPort * port, uint pins, int high)	USER_DEFINED	false
+080270e4	void constraint_abort(void)	USER_DEFINED	false
+080270ee	void app_I2C3_trap(void)	USER_DEFINED	false
+080270f0	void div64_zero_hook(void)	USER_DEFINED	false
+080270f2	int time_dst_unknown(L434_TM * tm)	USER_DEFINED	false
+080270f8	char * time_format_number(char * dst, int value, int width, int * length, int modifier, int * locale)	USER_DEFINED	false
+0802715a	int time_leap_year_test(int year_since_1900)	USER_DEFINED	false
+080271a4	int time_iso_week_index(int year, int weekday, int yday)	USER_DEFINED	false
+08027262	int time_iso_week_year(int year, int weekday, int yday)	USER_DEFINED	false
+0802727c	int time_compare_era_date(L434_TM * tm, char * text)	USER_DEFINED	false
+080272fc	char * time_find_era(L434_TM * tm, int * locale)	USER_DEFINED	false
+08027398	char * time_expand_conversion(L434_TM * tm, int * locale, int modifier, int spec, int * length, char * scratch)	USER_DEFINED	false
+0802794a	int app_usb_device_init(L434_USB_DevicePrefix * dev, byte * descriptors, byte id)	USER_DEFINED	false
+08027978	int app_usb_device_deinit(L434_USB_DevicePrefix * dev)	USER_DEFINED	false
+080279a2	int app_usb_register_class(L434_USB_DevicePrefix * dev, byte * ops)	USER_DEFINED	false
+080279b6	int app_usb_device_start(L434_USB_DevicePrefix * dev)	USER_DEFINED	false
+080279c0	int app_usb_in_complete_stub(void)	USER_DEFINED	false
+080279c4	int app_usb_set_class_config(L434_USB_DevicePrefix * dev, byte config)	USER_DEFINED	false
+080279e0	int app_usb_clear_class_config(L434_USB_DevicePrefix * dev, byte config)	USER_DEFINED	false
+080279f0	int app_usb_setup_stage(L434_USB_DevicePrefix * dev, byte * packet)	USER_DEFINED	false
+08027a4a	int app_usb_out_stage(L434_USB_DevicePrefix * dev, byte ep, byte * data)	USER_DEFINED	false
+08027ab6	int app_usb_in_stage(L434_USB_DevicePrefix * dev, byte ep, byte * data)	USER_DEFINED	false
+08027b64	int app_usb_bus_reset(L434_USB_DevicePrefix * dev)	USER_DEFINED	false
+08027ba8	int app_usb_set_speed(L434_USB_DevicePrefix * dev, int speed)	USER_DEFINED	false
+08027bae	int app_usb_suspend(L434_USB_DevicePrefix * dev)	USER_DEFINED	false
+08027bc0	int app_usb_resume(L434_USB_DevicePrefix * dev)	USER_DEFINED	false
+08027bce	int app_usb_start_of_frame(L434_USB_DevicePrefix * dev)	USER_DEFINED	false
+08027bea	void app_TIM22_trap(void)	USER_DEFINED	false
+08027bec	int app_usb_msc_init(L434_USB_DevicePrefix * dev, byte config)	USER_DEFINED	false
+08027c4a	int app_usb_msc_deinit(L434_USB_DevicePrefix * dev, byte config)	USER_DEFINED	false
+08027c7a	int app_usb_msc_setup(L434_USB_DevicePrefix * dev, L434_USB_Request * req)	USER_DEFINED	false
+08027d78	int app_usb_msc_in(L434_USB_DevicePrefix * dev, byte ep)	USER_DEFINED	false
+08027d82	int app_usb_msc_out(L434_USB_DevicePrefix * dev, byte ep)	USER_DEFINED	false
+08027d8c	byte * app_usb_msc_high_speed_config(ushort * length)	USER_DEFINED	false
+08027d94	byte * app_usb_msc_full_speed_config(ushort * length)	USER_DEFINED	false
+08027dae	byte * app_usb_msc_other_speed_config(ushort * length)	USER_DEFINED	false
+08027db6	byte * app_usb_msc_qualifier(ushort * length)	USER_DEFINED	false
+08027dd8	int app_usb_register_storage(L434_USB_DevicePrefix * dev, byte * ops)	USER_DEFINED	false
+08027de6	void app_I2C1_trap(void)	USER_DEFINED	false
+08027de8	void app_semihost_exit(void)	USER_DEFINED	false
+08027df4	char * locale_get_field(char * list, int index, int * length)	USER_DEFINED	false
+08027e34	int parse_strtol_checked(char * text, char * * endptr, int base, int * error)	USER_DEFINED	false
+08027ecc	int parse_strtol(char * text, char * * endptr, int base)	USER_DEFINED	false
+08027ed6	char * time_zone_name_null(void)	USER_DEFINED	false
+08027eda	void app_I2C2_trap(void)	USER_DEFINED	false
+08027edc	void app_usb_enable_clock_and_irq(L434_PCD * pcd)	USER_DEFINED	false
+08027f06	void app_usb_pcd_msp_deinit(L434_PCD * pcd)	USER_DEFINED	false
+08027f24	void app_usb_setup_callback(L434_PCD * pcd)	USER_DEFINED	false
+08027f38	void app_usb_out_callback(L434_PCD * pcd, uint ep)	USER_DEFINED	false
+08027f54	void app_usb_in_callback(L434_PCD * pcd, uint ep)	USER_DEFINED	false
+08027f6e	void app_usb_sof_callback(L434_PCD * pcd)	USER_DEFINED	false
+08027f7c	void app_usb_reset_callback(L434_PCD * pcd)	USER_DEFINED	false
+08027f94	void app_usb_suspend_callback(L434_PCD * pcd)	USER_DEFINED	false
+08027fb4	void app_usb_resume_callback(L434_PCD * pcd)	USER_DEFINED	false
+08027fd8	int app_usb_ll_init(L434_USB_DevicePrefix * dev)	USER_DEFINED	false
+08028044	int app_usb_ll_deinit(L434_USB_DevicePrefix * dev)	USER_DEFINED	false
+08028064	int app_usb_ll_start(L434_USB_DevicePrefix * dev)	USER_DEFINED	false
+08028084	int app_usb_ll_stop(L434_USB_DevicePrefix * dev)	USER_DEFINED	false
+080280a4	int app_usb_ll_open_ep(L434_USB_DevicePrefix * dev, uint ep, uint type, uint max_packet)	USER_DEFINED	false
+080280ca	int app_usb_ll_close_ep(L434_USB_DevicePrefix * dev, uint ep)	USER_DEFINED	false
+080280ea	int app_usb_ll_flush_ep(L434_USB_DevicePrefix * dev, uint ep)	USER_DEFINED	false
+0802810a	int app_usb_ll_stall_ep(L434_USB_DevicePrefix * dev, uint ep)	USER_DEFINED	false
+0802812a	int app_usb_ll_clear_stall(L434_USB_DevicePrefix * dev, uint ep)	USER_DEFINED	false
+0802814a	int app_usb_ll_is_stalled(L434_USB_DevicePrefix * dev, uint ep)	USER_DEFINED	false
+08028170	int app_usb_ll_set_address(L434_USB_DevicePrefix * dev, uint address)	USER_DEFINED	false
+08028190	int app_usb_ll_transmit(L434_USB_DevicePrefix * dev, uint ep, byte * buffer, uint size)	USER_DEFINED	false
+080281b0	int app_usb_ll_prepare_receive(L434_USB_DevicePrefix * dev, uint ep, byte * buffer, uint size)	USER_DEFINED	false
+080281d0	uint app_usb_ll_rx_count(L434_USB_DevicePrefix * dev, uint ep)	USER_DEFINED	false
+080281de	void * app_usb_static_class_buffer(void)	USER_DEFINED	false
+080281f4	void app_usb_static_free_noop(void)	USER_DEFINED	false
+080281f6	void app_usb_resume_hook_noop(void)	USER_DEFINED	false
+080281f8	int app_usb_device_request(L434_USB_DevicePrefix * dev, L434_USB_Request * req)	USER_DEFINED	false
+08028244	int app_usb_interface_request(L434_USB_DevicePrefix * dev, L434_USB_Request * req)	USER_DEFINED	false
+0802827e	int app_usb_endpoint_request(L434_USB_DevicePrefix * dev, L434_USB_Request * req)	USER_DEFINED	false
+080283a8	void app_usb_get_descriptor(L434_USB_DevicePrefix * dev, L434_USB_Request * req)	USER_DEFINED	false
+080284d4	void app_usb_set_address(L434_USB_DevicePrefix * dev, L434_USB_Request * req)	USER_DEFINED	false
+0802851e	void app_usb_set_configuration(L434_USB_DevicePrefix * dev, L434_USB_Request * req)	USER_DEFINED	false
+080285b8	void app_usb_get_configuration(L434_USB_DevicePrefix * dev, L434_USB_Request * req)	USER_DEFINED	false
+080285f0	void app_usb_get_status(L434_USB_DevicePrefix * dev)	USER_DEFINED	false
+08028620	void app_usb_set_feature(L434_USB_DevicePrefix * dev, L434_USB_Request * req)	USER_DEFINED	false
+08028646	void app_usb_clear_feature(L434_USB_DevicePrefix * dev, L434_USB_Request * req)	USER_DEFINED	false
+0802867a	void app_usb_parse_setup(L434_USB_Request * req, byte * packet)	USER_DEFINED	false
+080286a2	void app_usb_stall_control_pipe(L434_USB_DevicePrefix * dev)	USER_DEFINED	false
+080286b6	void app_usb_make_string_descriptor(char * src, byte * dst, ushort * length)	USER_DEFINED	false
+080286f2	byte app_usb_string_length8(char * src)	USER_DEFINED	false
+08028706	int app_usb_control_send(L434_USB_DevicePrefix * dev, byte * data, ushort size)	USER_DEFINED	false
+08028724	int app_usb_control_continue_in(L434_USB_DevicePrefix * dev, byte * data, ushort size)	USER_DEFINED	false
+08028734	int app_usb_control_continue_out(L434_USB_DevicePrefix * dev, byte * data, ushort size)	USER_DEFINED	false
+08028744	int app_usb_control_send_status(L434_USB_DevicePrefix * dev)	USER_DEFINED	false
+0802875c	int app_usb_control_receive_status(L434_USB_DevicePrefix * dev)	USER_DEFINED	false
+08028774	void app_bot_init(L434_AppMSC * dev)	USER_DEFINED	false
+080287b4	void app_bot_reset(L434_AppMSC * dev)	USER_DEFINED	false
+080287d2	void app_bot_deinit(L434_AppMSC * dev)	USER_DEFINED	false
+080287de	void app_bot_data_in(L434_AppMSC * dev, byte ep)	USER_DEFINED	false
+0802881c	void app_bot_data_out(L434_AppMSC * dev, byte ep)	USER_DEFINED	false
+08028856	void app_bot_decode_cbw(L434_AppMSC * dev)	USER_DEFINED	false
+080288fa	void app_bot_send_data(L434_AppMSC * dev, byte * buffer, uint length)	USER_DEFINED	false
+08028932	void app_bot_send_csw(L434_AppMSC * dev, byte status)	USER_DEFINED	false
+08028964	void app_bot_abort(L434_AppMSC * dev)	USER_DEFINED	false
+080289cc	void app_bot_clear_feature_complete(L434_AppMSC * dev, byte ep)	USER_DEFINED	false
+080289f6	void app_SPI1_trap(void)	USER_DEFINED	false
+080289f8	uint parse_strtoul_checked(char * text, char * * endptr, int base, int * error)	USER_DEFINED	false
+08028b3c	int app_usb_pcd_init(L434_PCD * pcd)	USER_DEFINED	false
+08028c02	int app_usb_pcd_deinit(L434_PCD * pcd)	USER_DEFINED	false
+08028c28	int app_usb_pcd_start(L434_PCD * pcd)	USER_DEFINED	false
+08028c3c	int app_usb_pcd_stop(L434_PCD * pcd)	USER_DEFINED	false
+08028c72	void app_usb_pcd_irq(L434_PCD * pcd)	USER_DEFINED	false
+08028e30	int app_usb_pcd_set_address(L434_PCD * pcd, uint address)	USER_DEFINED	false
+08028e5c	int app_usb_pcd_open_ep(L434_PCD * pcd, uint ep, uint max_packet, uint type)	USER_DEFINED	false
+08029130	int app_usb_pcd_close_ep(L434_PCD * pcd, uint ep)	USER_DEFINED	false
+080292ac	int app_usb_pcd_receive(L434_PCD * pcd, uint ep, byte * buffer, uint size)	USER_DEFINED	false
+080293fc	uint app_usb_pcd_rx_count(L434_PCD * pcd, uint ep)	USER_DEFINED	false
+08029412	int app_usb_pcd_transmit(L434_PCD * pcd, uint ep, byte * buffer, uint size)	USER_DEFINED	false
+08029598	int app_usb_pcd_set_stall(L434_PCD * pcd, uint ep)	USER_DEFINED	false
+08029630	int app_usb_pcd_clear_stall(L434_PCD * pcd, uint ep)	USER_DEFINED	false
+080296ea	int app_usb_pcd_flush_stub(L434_PCD * pcd, uint ep)	USER_DEFINED	false
+0802970c	void app_usb_write_pma(byte * usb, byte * src, uint offset, uint size)	USER_DEFINED	false
+08029732	void app_usb_read_pma(byte * usb, byte * dst, uint offset, uint size)	USER_DEFINED	false
+0802974e	void app_usb_pcd_transfer_irq(L434_PCD * pcd)	USER_DEFINED	false
+08029a9c	int app_usb_pcd_config_pma(L434_PCD * pcd, uint ep, int double_buffer, uint offset)	USER_DEFINED	false
+08029ade	int app_usb_enable_battery_charging_detection(L434_PCD * pcd)	USER_DEFINED	false
+08029b00	int app_usb_enable_lpm(L434_PCD * pcd)	USER_DEFINED	false
+08029b28	void app_usb_lpm_hook_noop(void)	USER_DEFINED	false
+08029b2a	void app_SPI2_trap(void)	USER_DEFINED	false
+08029b2c	int app_scsi_dispatch(L434_AppMSC * dev, byte lun, byte * cdb)	USER_DEFINED	false
+08029bc2	int app_scsi_read_toc(L434_AppMSC * dev, byte lun, byte * cdb)	USER_DEFINED	false
+08029c26	int app_scsi_test_unit_ready(L434_AppMSC * dev, byte lun, byte * cdb)	USER_DEFINED	false
+08029c78	int app_scsi_inquiry(L434_AppMSC * dev, byte lun, byte * cdb)	USER_DEFINED	false
+08029cda	int app_scsi_read_capacity10(L434_AppMSC * dev, byte lun, byte * cdb)	USER_DEFINED	false
+08029d4a	int app_scsi_read_format_capacities(L434_AppMSC * dev, byte lun, byte * cdb)	USER_DEFINED	false
+08029dce	int app_scsi_mode_sense6(L434_AppMSC * dev, byte lun, byte * cdb)	USER_DEFINED	false
+08029df0	int app_scsi_mode_sense10(L434_AppMSC * dev, byte lun, byte * cdb)	USER_DEFINED	false
+08029e12	int app_scsi_request_sense(L434_AppMSC * dev, byte lun, byte * cdb)	USER_DEFINED	false
+08029e8e	void app_scsi_queue_sense(L434_AppMSC * dev, byte lun, byte key, byte asc)	USER_DEFINED	false
+08029ed4	int app_scsi_no_data(L434_AppMSC * dev, byte lun, byte * cdb)	USER_DEFINED	false
+08029ee2	int app_scsi_read10(L434_AppMSC * dev, byte lun, byte * cdb)	USER_DEFINED	false
+08029fb0	int app_scsi_write10(L434_AppMSC * dev, byte lun, byte * cdb)	USER_DEFINED	false
+0802a0a8	int app_scsi_verify10(L434_AppMSC * dev, byte lun, byte * cdb)	USER_DEFINED	false
+0802a0f0	int app_scsi_check_range(L434_AppMSC * dev, byte lun, uint block, uint count)	USER_DEFINED	false
+0802a116	int app_scsi_read_chunk(L434_AppMSC * dev, byte lun)	USER_DEFINED	false
+0802a1ac	int app_scsi_write_chunk(L434_AppMSC * dev, byte lun)	USER_DEFINED	false
+0802a25c	void scsi_encode_toc_address(byte * dst, int msf, uint sector)	USER_DEFINED	false
+0802a2aa	uint scsi_build_toc(int msf, int format, byte * dst)	USER_DEFINED	false
+0802a370	void app_init(void)	USER_DEFINED	false
+0802a3f6	void app_state_loop(void)	USER_DEFINED	false
+0802ac0c	void sample_acquire_and_stage(void)	USER_DEFINED	false
+0802aca4	void sample_commit_then_acquire(void)	USER_DEFINED	false
+0802acb2	void sample_commit_staged(int check_range)	USER_DEFINED	false
+0802ad5c	void lcd_handle_stop_profile_prompt(uint mask, char * text)	USER_DEFINED	false
+0802adf4	void lcd_select_ready_prompt(void)	USER_DEFINED	false
+0802ae30	void lcd_show_start_prompt_or_measurement(uint mode)	USER_DEFINED	false
+0802aeb0	void state_ready(void)	USER_DEFINED	false
+0802af64	void state_enter_run_with_staged_sample(void)	USER_DEFINED	false
+0802aff0	void state_restore_run(void)	USER_DEFINED	false
+0802b070	void state_stop_substate2(void)	USER_DEFINED	false
+0802b108	void state_stop(void)	USER_DEFINED	false
+0802b1a4	void state_usb_pdf(void)	USER_DEFINED	false
+0802b218	void usb_prepare_connection_events(void)	USER_DEFINED	false
+0802b230	uint adc_read_packed_sample(void)	USER_DEFINED	false
+0802b294	void sample_acquire_and_log(void)	USER_DEFINED	false
+0802b3b8	void lcd_render_measurement(void)	USER_DEFINED	false
+0802b59c	void app_recover_after_reset(void)	USER_DEFINED	false
+0802b6a4	void lcd_update_status(uint mode)	USER_DEFINED	false
+0802b730	void state_return_to_ready(void)	USER_DEFINED	false
+0802b77c	void app_adc_conditional_hsi_delay(void)	USER_DEFINED	false
+0802b830	void check_supply_at_start(void)	USER_DEFINED	false
+0802b854	void app_check_rcc_csr(void)	USER_DEFINED	false
+0802b8c4	void adc_reset_and_clear(void)	USER_DEFINED	false
+0802b8ec	int adc_acquire(void)	USER_DEFINED	false
+0802bb50	int f32_trunc_saturate(float x)	USER_DEFINED	false
+0802bb8a	void app_USART1_trap(void)	USER_DEFINED	false
+0802e6bc	byte * app_usb_descriptor_device(int speed, ushort * length)	USER_DEFINED	false
+0802e6dc	byte * app_usb_descriptor_language(int speed, ushort * length)	USER_DEFINED	false
+0802e6e4	byte * app_usb_descriptor_product(int speed, ushort * length)	USER_DEFINED	false
+0802e708	byte * app_usb_descriptor_manufacturer(int speed, ushort * length)	USER_DEFINED	false
+0802e71a	byte * app_usb_descriptor_serial(int speed, ushort * length)	USER_DEFINED	false
+0802e73a	byte * app_usb_descriptor_configuration(int speed, ushort * length)	USER_DEFINED	false
+0802e75a	byte * app_usb_descriptor_interface(int speed, ushort * length)	USER_DEFINED	false
+0802e968	void app_HardFault_handler(void)	USER_DEFINED	false
+0802e990	void app_SysTick_handler(void)	USER_DEFINED	false
+0802e998	void app_EXTI0_1_handler(void)	USER_DEFINED	false
+0802e9ae	void app_PVD_handler(void)	USER_DEFINED	false
+0802e9c6	void app_RTC_handler(void)	USER_DEFINED	false
+0802e9fc	void app_LPTIM1_handler(void)	USER_DEFINED	false
+0802ea04	void app_USB_handler(void)	USER_DEFINED	false
+0802ea12	void app_ADC1_COMP_handler(void)	USER_DEFINED	false
+0802ea3c	void app_increment_tick(void)	USER_DEFINED	false
+0802eda8	void app_clock_reset_and_vtor(void)	USER_DEFINED	false
+0802ee8a	void app_USART2_trap(void)	USER_DEFINED	false
+0802ef34	int app_usb_storage_init(byte lun)	USER_DEFINED	false
+0802ef38	int app_usb_storage_capacity(byte lun, uint * blocks, ushort * size)	USER_DEFINED	false
+0802ef50	int app_usb_storage_ready(byte lun)	USER_DEFINED	false
+0802ef54	int app_usb_storage_write_protected(byte lun)	USER_DEFINED	false
+0802ef58	int app_usb_storage_read(byte lun, byte * data, uint block, ushort count)	USER_DEFINED	false
+0802ef68	int app_usb_storage_write(byte lun, byte * data, uint block, ushort count)	USER_DEFINED	false
+0802ef78	int app_usb_storage_max_lun(void)	USER_DEFINED	false
+0802efbc	uint * app_zero_ram_ranges(uint * table)	USER_DEFINED	false
+0802f060	uint * app_copy_ram_ranges(uint * table)	USER_DEFINED	false
+0802f0bc	void app_init_ram_sections(void)	USER_DEFINED	false
+0802f194	void app_runtime_start(void)	USER_DEFINED	false
+0802f1b2	int app_should_init_ram(void)	USER_DEFINED	false
+0802f1b6	void app_runtime_exit(void)	USER_DEFINED	false
+0802f1be	void app_LPUART1_shared_trap(void)	USER_DEFINED	false
+0802f1c0	void app_runtime_exit_loop(void)	USER_DEFINED	false
+0802f1ca	void app_LCD_trap(void)	USER_DEFINED	false
+0802f1cc	void app_setup_psp(void)	USER_DEFINED	false
+0802f220	void app_Reset(void)	USER_DEFINED	false

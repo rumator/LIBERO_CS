@@ -1,0 +1,106 @@
+﻿Entry;Name;Instruction;Bytes;Class;Evidence
+0x8001436;boot_system_reset_early;0x8001446;fde7;reset;DSB after SYSRESETREQ followed by NOP and B to NOP.
+0x8001460;boot_request_reset_early;0x8001462;fff7e8ff;noreturn;Calls boot_system_reset_early, no fall-through.
+0x8001d7e;boot_NonMaskableInt_trap;0x8001d7e;fee7;vector;Default vector points to a B-to-self handler.
+0x8001d80;boot_format_engine;0x8002268;b4e3;PIC+B;Thumb B, no link. Internal branch to 080029d4, not a call. Keep edge in CFG.
+0x8001d80;boot_format_engine;0x800232c;52e3;PIC+B;Thumb B, no link. Internal branch to 080029d4, not a call. Keep edge in CFG.
+0x8001d80;boot_format_engine;0x80029a6;15e0;PIC+B;Thumb B, no link. Internal branch to 080029d4, not a call. Keep edge in CFG.
+0x8001d80;boot_format_engine;0x800286c;b2e0;PIC+B;Thumb B, no link. Internal branch to 080029d4, not a call. Keep edge in CFG.
+0x8001d80;boot_format_engine;0x800284c;c2e0;PIC+B;Thumb B, no link. Internal branch to 080029d4, not a call. Keep edge in CFG.
+0x8001d80;boot_format_engine;0x80023ec;f2e2;PIC+B;Thumb B, no link. Internal branch to 080029d4, not a call. Keep edge in CFG.
+0x8001d80;boot_format_engine;0x80021e6;f5e3;PIC+B;Thumb B, no link. Internal branch to 080029d4, not a call. Keep edge in CFG.
+0x8002c06;boot_SVCall_trap;0x8002c06;fee7;vector;Default vector points to a B-to-self handler.
+0x8002c5e;boot_PendSV_trap;0x8002c5e;fee7;vector;Default vector points to a B-to-self handler.
+0x8002c76;boot_WWDG_trap;0x8002c76;fee7;vector;Default vector points to a B-to-self handler.
+0x8002db6;boot_FLASH_trap;0x8002db6;fee7;vector;Default vector points to a B-to-self handler.
+0x8003104;boot_i64_divmod;0x800319e;9042;divmod64;Instruction belongs to boot_u64_divmod called by boot_i64_divmod. Low-word compare when r1 == r3. BHS resumes division, else quotient zero. Reached under emulation.
+0x8003142;boot_u64_divmod;0x800319e;9042;divmod64;Low-word compare when r1 == r3. BHS resumes division, else quotient zero. Reached under emulation.
+0x80031b6;boot_RCC_CRS_trap;0x80031b6;fee7;vector;Default vector points to a B-to-self handler.
+0x80031ba;boot_EXTI2_3_trap;0x80031ba;fee7;vector;Default vector points to a B-to-self handler.
+0x80046fa;boot_EXTI4_15_trap;0x80046fa;fee7;vector;Default vector points to a B-to-self handler.
+0x8005412;boot_TSC_trap;0x8005412;fee7;vector;Default vector points to a B-to-self handler.
+0x8005866;boot_DMA1_Channel1_trap;0x8005866;fee7;vector;Default vector points to a B-to-self handler.
+0x8005ae2;boot_DMA1_Channel2_3_trap;0x8005ae2;fee7;vector;Default vector points to a B-to-self handler.
+0x80064de;boot_DMA1_Channel4_5_6_7_trap;0x80064de;fee7;vector;Default vector points to a B-to-self handler.
+0x800673a;boot_USART4_5_trap;0x800673a;fee7;vector;Default vector points to a B-to-self handler.
+0x8006a04;boot_system_reset;0x8006a14;fde7;reset;DSB after SYSRESETREQ followed by NOP and B to NOP.
+0x8006a16;boot_main;0x8006a26;fff7edff;noreturn;Calls boot_system_reset, no fall-through.
+0x8006a16;boot_main;0x8006ac6;fff79dff;noreturn;Calls boot_system_reset, no fall-through.
+0x8006f2e;boot_TIM2_trap;0x8006f2e;fee7;vector;Default vector points to a B-to-self handler.
+0x80070c6;boot_TIM3_trap;0x80070c6;fee7;vector;Default vector points to a B-to-self handler.
+0x80070d2;boot_TIM6_DAC_trap;0x80070d2;fee7;vector;Default vector points to a B-to-self handler.
+0x8007118;boot_TIM7_trap;0x8007118;fee7;vector;Default vector points to a B-to-self handler.
+0x800711a;boot_TIM21_trap;0x800711a;fee7;vector;Default vector points to a B-to-self handler.
+0x800711c;boot_I2C3_trap;0x800711c;fee7;vector;Default vector points to a B-to-self handler.
+0x800711e;boot_TIM22_trap;0x800711e;fee7;vector;Default vector points to a B-to-self handler.
+0x8007120;boot_I2C1_trap;0x8007120;fee7;vector;Default vector points to a B-to-self handler.
+0x8007122;boot_I2C2_trap;0x8007122;fee7;vector;Default vector points to a B-to-self handler.
+0x8007124;boot_SPI1_trap;0x8007124;fee7;vector;Default vector points to a B-to-self handler.
+0x8007126;boot_SPI2_trap;0x8007126;fee7;vector;Default vector points to a B-to-self handler.
+0x8007128;boot_USART1_trap;0x8007128;fee7;vector;Default vector points to a B-to-self handler.
+0x800712a;boot_USART2_trap;0x800712a;fee7;vector;Default vector points to a B-to-self handler.
+0x800712c;boot_LPUART1_shared_trap;0x800712c;fee7;vector;Default vector points to a B-to-self handler.
+0x800712e;boot_LCD_trap;0x800712e;fee7;vector;Default vector points to a B-to-self handler.
+0x801b4b2;app_NonMaskableInt_trap;0x801b4b2;fee7;vector;Default vector points to a B-to-self handler.
+0x801b974;pdf_build_report_stream;0x801cc64;2be1;PIC+B;Thumb B, no link. Internal branch to 0801cebe, not a call. Keep edge in CFG.
+0x801b974;pdf_build_report_stream;0x801c940;bde2;PIC+B;Thumb B, no link. Internal branch to 0801cebe, not a call. Keep edge in CFG.
+0x801b974;pdf_build_report_stream;0x801c804;5be3;PIC+B;Thumb B, no link. Internal branch to 0801cebe, not a call. Keep edge in CFG.
+0x801b974;pdf_build_report_stream;0x801c7ac;87e3;PIC+B;Thumb B, no link. Internal branch to 0801cebe, not a call. Keep edge in CFG.
+0x801b974;pdf_build_report_stream;0x801c778;a1e3;PIC+B;Thumb B, no link. Internal branch to 0801cebe, not a call. Keep edge in CFG.
+0x801b974;pdf_build_report_stream;0x801c750;b5e3;PIC+B;Thumb B, no link. Internal branch to 0801cebe, not a call. Keep edge in CFG.
+0x801b974;pdf_build_report_stream;0x801ccbe;fee0;PIC+B;Thumb B, no link. Internal branch to 0801cebe, not a call. Keep edge in CFG.
+0x801d9f2;app_SVCall_trap;0x801d9f2;fee7;vector;Default vector points to a B-to-self handler.
+0x801e33a;state_update_word_and_crc;0x801e36e;04f071fe;noreturn;Calls fatal_error_loop, no fall-through.
+0x801e33a;state_update_word_and_crc;0x801e3b6;04f04dfe;noreturn;Calls fatal_error_loop, no fall-through.
+0x801e33a;state_update_word_and_crc;0x801e3fa;04f02bfe;noreturn;Calls fatal_error_loop, no fall-through.
+0x801e404;state_checkpoint_changed_words;0x801e466;04f0f5fd;noreturn;Calls fatal_error_loop, no fall-through.
+0x801e404;state_checkpoint_changed_words;0x801e4e2;04f0b7fd;noreturn;Calls fatal_error_loop, no fall-through.
+0x801e874;state_init_template;0x801e91c;04f09afb;noreturn;Calls fatal_error_loop, no fall-through.
+0x801ebd2;stats_store_mkt_sum;0x801ec1a;04f01bfa;noreturn;Calls fatal_error_loop, no fall-through.
+0x801f0d0;i64_ge;0x801f0d6;9042;cmp64;Signed 64-bit compare r1:r0 < r3:r2 branches to 0x801f0de. Low words compared unsigned only when high words match.
+0x801f0e2;i64_le;0x801f0e8;8242;cmp64;Signed 64-bit compare r3:r2 < r1:r0 branches to 0x801f0f0. Low words compared unsigned only when high words match.
+0x801f106;app_PendSV_trap;0x801f106;fee7;vector;Default vector points to a B-to-self handler.
+0x801f41a;app_WWDG_trap;0x801f41a;fee7;vector;Default vector points to a B-to-self handler.
+0x801fd7e;app_FLASH_trap;0x801fd7e;fee7;vector;Default vector points to a B-to-self handler.
+0x8020004;eeprom_write_word_with_retry;0x802004a;03f003f8;noreturn;Calls fatal_error_loop, no fall-through.
+0x8020054;flash_write_word_with_retry;0x802009a;02f0dbff;noreturn;Calls fatal_error_loop, no fall-through.
+0x80200b4;flash_erase_with_retry;0x802010e;02f0a1ff;noreturn;Calls fatal_error_loop, no fall-through.
+0x8020176;app_RCC_CRS_trap;0x8020176;fee7;vector;Default vector points to a B-to-self handler.
+0x80213dc;format_engine;0x80218c4;b4e3;PIC+B;Thumb B, no link. Internal branch to 08022030, not a call. Keep edge in CFG.
+0x80213dc;format_engine;0x8021988;52e3;PIC+B;Thumb B, no link. Internal branch to 08022030, not a call. Keep edge in CFG.
+0x80213dc;format_engine;0x8022002;15e0;PIC+B;Thumb B, no link. Internal branch to 08022030, not a call. Keep edge in CFG.
+0x80213dc;format_engine;0x8021ec8;b2e0;PIC+B;Thumb B, no link. Internal branch to 08022030, not a call. Keep edge in CFG.
+0x80213dc;format_engine;0x8021ea8;c2e0;PIC+B;Thumb B, no link. Internal branch to 08022030, not a call. Keep edge in CFG.
+0x80213dc;format_engine;0x8021a48;f2e2;PIC+B;Thumb B, no link. Internal branch to 08022030, not a call. Keep edge in CFG.
+0x80213dc;format_engine;0x8021842;f5e3;PIC+B;Thumb B, no link. Internal branch to 08022030, not a call. Keep edge in CFG.
+0x8022252;app_EXTI2_3_trap;0x8022252;fee7;vector;Default vector points to a B-to-self handler.
+0x8022296;app_EXTI4_15_trap;0x8022296;fee7;vector;Default vector points to a B-to-self handler.
+0x802263e;app_TSC_trap;0x802263e;fee7;vector;Default vector points to a B-to-self handler.
+0x80238e8;profile_write_part;0x8023992;fff75ffb;noreturn;Calls fatal_error_loop, no fall-through.
+0x8023a22;app_DMA1_Channel1_trap;0x8023a22;fee7;vector;Default vector points to a B-to-self handler.
+0x8023ad6;app_DMA1_Channel2_3_trap;0x8023ad6;fee7;vector;Default vector points to a B-to-self handler.
+0x8023ff2;app_DMA1_Channel4_5_6_7_trap;0x8023ff2;fee7;vector;Default vector points to a B-to-self handler.
+0x8025466;app_USART4_5_trap;0x8025466;fee7;vector;Default vector points to a B-to-self handler.
+0x80256de;app_TIM2_trap;0x80256de;fee7;vector;Default vector points to a B-to-self handler.
+0x80256f2;app_TIM3_trap;0x80256f2;fee7;vector;Default vector points to a B-to-self handler.
+0x8025752;i64_divmod;0x80257ec;9042;divmod64;Instruction belongs to u64_divmod called by i64_divmod. Low-word compare when r1 == r3. BHS resumes division, else quotient zero. Reached under emulation.
+0x8025790;u64_divmod;0x80257ec;9042;divmod64;Low-word compare when r1 == r3. BHS resumes division, else quotient zero. Reached under emulation.
+0x80257fa;app_TIM6_DAC_trap;0x80257fa;fee7;vector;Default vector points to a B-to-self handler.
+0x8025a82;app_TIM7_trap;0x8025a82;fee7;vector;Default vector points to a B-to-self handler.
+0x8025b76;app_TIM21_trap;0x8025b76;fee7;vector;Default vector points to a B-to-self handler.
+0x8025c46;app_system_reset;0x8025c56;fde7;reset;DSB after SYSRESETREQ followed by NOP and B to NOP.
+0x8025c70;app_request_reset;0x8025c72;fff7e8ff;noreturn;Calls app_system_reset, no fall-through.
+0x8026682;device_record_update_word_crc;0x80266b0;fcf7d0fc;noreturn;Calls fatal_error_loop, no fall-through.
+0x8026682;device_record_update_word_crc;0x80266de;fcf7b9fc;noreturn;Calls fatal_error_loop, no fall-through.
+0x80268c0;device_record_seed_from_template;0x8026918;fcf79cfb;noreturn;Calls fatal_error_loop, no fall-through.
+0x8026eac;app_verify_own_crc;0x8026ee4;fcf7b6f8;noreturn;Calls fatal_error_loop, no fall-through.
+0x80270ee;app_I2C3_trap;0x80270ee;fee7;vector;Default vector points to a B-to-self handler.
+0x8027bea;app_TIM22_trap;0x8027bea;fee7;vector;Default vector points to a B-to-self handler.
+0x8027de6;app_I2C1_trap;0x8027de6;fee7;vector;Default vector points to a B-to-self handler.
+0x8027eda;app_I2C2_trap;0x8027eda;fee7;vector;Default vector points to a B-to-self handler.
+0x80289f6;app_SPI1_trap;0x80289f6;fee7;vector;Default vector points to a B-to-self handler.
+0x8029b2a;app_SPI2_trap;0x8029b2a;fee7;vector;Default vector points to a B-to-self handler.
+0x802bb8a;app_USART1_trap;0x802bb8a;fee7;vector;Default vector points to a B-to-self handler.
+0x802ee8a;app_USART2_trap;0x802ee8a;fee7;vector;Default vector points to a B-to-self handler.
+0x802f1be;app_LPUART1_shared_trap;0x802f1be;fee7;vector;Default vector points to a B-to-self handler.
+0x802f1ca;app_LCD_trap;0x802f1ca;fee7;vector;Default vector points to a B-to-self handler.

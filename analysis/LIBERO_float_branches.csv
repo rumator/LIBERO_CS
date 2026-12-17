@@ -1,0 +1,21 @@
+﻿call;branch;function;compare;opcode;target;condition
+0801a142;0801a146;pdf_plot_axes_and_guides;0x0801fd24;bhi;0x0801a164;Finite float inputs: branch if r0 < r1. Uses APSR from 0x0801fd24. Operand bits preserved.
+0801a14c;0801a150;pdf_plot_axes_and_guides;0x0801fd24;bhi;0x0801a164;Finite float inputs: branch if r0 < r1. Uses APSR from 0x0801fd24. Operand bits preserved.
+0801a1ba;0801a1be;pdf_plot_axes_and_guides;0x0801fd24;bhi;0x0801a1da;Finite float inputs: branch if r0 < r1. Uses APSR from 0x0801fd24. Operand bits preserved.
+0801a1c4;0801a1c8;pdf_plot_axes_and_guides;0x0801fd24;bhi;0x0801a1da;Finite float inputs: branch if r0 < r1. Uses APSR from 0x0801fd24. Operand bits preserved.
+0801a36c;0801a370;pdf_plot_axes_and_guides;0x0801fd24;bhi;0x0801a39a;Finite float inputs: branch if r0 < r1. Uses APSR from 0x0801fd24. Operand bits preserved.
+0801a378;0801a37c;pdf_plot_axes_and_guides;0x0801fd24;bhi;0x0801a39a;Finite float inputs: branch if r0 < r1. Uses APSR from 0x0801fd24. Operand bits preserved.
+0801ebea;0801ebee;stats_store_mkt_sum;0x080239fc;bcc;0x0801ebfa;Finite float inputs: branch if r0 < r1. Uses APSR from 0x080239fc. Operand bits preserved.
+0801ebf4;0801ebf8;stats_store_mkt_sum;0x080239fc;bcs;0x0801ec2a;Finite float inputs: branch if r0 >= r1. Uses APSR from 0x080239fc. Operand bits preserved.
+0801ecf6;0801ecfa;accumulate_threshold_durations;0x08023aa4;bhi;0x0801ed08;Finite double inputs: branch if r1:r0 < r3:r2. Uses APSR from 0x08023aa4. Operand bits preserved.
+0801f242;0801f246;round_decimal_places;0x08023aa4;bhi;0x0801f25a;Finite double inputs: branch if r1:r0 < r3:r2. Uses APSR from 0x08023aa4. Operand bits preserved.
+0801f262;0801f266;round_decimal_places;0x08023aa4;bhi;0x0801f27e;Finite double inputs: branch if r1:r0 < r3:r2. Uses APSR from 0x08023aa4. Operand bits preserved.
+0801f9b4;0801f9b8;plot_copy_point_and_compare;0x080239fc;bcs;0x0801f9be;Finite float inputs: branch if r0 >= r1. Uses APSR from 0x080239fc. Operand bits preserved.
+0801f9c2;0801f9c6;plot_copy_point_and_compare;0x080239fc;bcs;0x0801f9ca;Finite float inputs: branch if r0 >= r1. Uses APSR from 0x080239fc. Operand bits preserved.
+0801fc32;0801fc36;plot_run_callbacks;0x080239fc;bcc;0x0801fc3e;Finite float inputs: branch if r0 < r1. Uses APSR from 0x080239fc. Operand bits preserved.
+0801fc5e;0801fc62;plot_run_callbacks;0x080239fc;bcc;0x0801fc6c;Finite float inputs: branch if r0 < r1. Uses APSR from 0x080239fc. Operand bits preserved.
+0802241c;08022420;format_decimal_checked;0x08023aa4;bhi;0x08022452;Finite double inputs: branch if r1:r0 < r3:r2. Uses APSR from 0x08023aa4. Operand bits preserved.
+0802245a;0802245e;format_decimal_checked;0x08023aa4;bhi;0x08022490;Finite double inputs: branch if r1:r0 < r3:r2. Uses APSR from 0x08023aa4. Operand bits preserved.
+08022570;08022574;ntc_resistance_to_kelvin;0x08025a50;bcs;0x0802257a;Finite double inputs: branch if r1:r0 >= r3:r2. Uses APSR from 0x08025a50. Operand bits preserved.
+08026d2e;08026d32;f64_exp_scaled;0x08025a50;bcs;0x08026d44;Finite double inputs: branch if r1:r0 >= r3:r2. Uses APSR from 0x08025a50. Operand bits preserved.
+0802bac6;0802baca;adc_acquire;0x080239fc;bcs;0x0802bace;Finite float inputs: branch if r0 >= r1. Uses APSR from 0x080239fc. Operand bits preserved.

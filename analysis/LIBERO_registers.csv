@@ -1,0 +1,36 @@
+entry;function;registers;interpretation
+080018d0;boot_usb_get_descriptor;in_r2;The callback writes the length through a stack pointer. Ignore the initial slot value.
+08001cc8;boot_signed_divmod;extraout_r0,extraout_r1;Quotient and remainder use separate registers. Division by zero takes a separate path outside the test set.
+08001cce;boot_unsigned_divmod;extraout_r0,extraout_r1;Quotient and remainder use separate registers. Division by zero takes a separate path outside the test set.
+08002a2e;boot_format_integer;extraout_r2;R2 holds the low word of the remainder used to select a digit.
+08003104;boot_i64_divmod;extraout_r0,extraout_r1;Quotient and remainder use separate registers. Division by zero takes a separate path outside the test set.
+08003142;boot_u64_divmod;extraout_r0,extraout_r1;Quotient and remainder use separate registers. Division by zero takes a separate path outside the test set.
+080057e0;boot_format_to_string;in_r2,in_r3;Variadic arguments start in R2 and R3 and continue on the stack.
+08005c5c;boot_time_breakdown_core;extraout_r2,extraout_r3;R3:R2 holds the 64-bit time division remainder. Checked against calendar results.
+08006fc0;boot_zero_ram_ranges;unaff_r9;R9 provides a relative base for odd destinations. Both tables use even absolute destinations.
+08006ffc;boot_copy_ram_ranges;unaff_r9;R9 provides a relative base for odd destinations. Both tables use even absolute destinations.
+0801d6d8;pdf_write_stream_length_objects;in_r1;Only one zero byte of the local word is emitted.
+0801d7f4;format_to_string;in_r2,in_r3;Variadic arguments start in R2 and R3 and continue on the stack.
+0801d93e;signed_divmod;extraout_r0,extraout_r1;Quotient and remainder use separate registers. Division by zero takes a separate path outside the test set.
+0801d944;unsigned_divmod;extraout_r0,extraout_r1;Quotient and remainder use separate registers. Division by zero takes a separate path outside the test set.
+0801ea84;stats_replay_log_since_checkpoint;in_r2;Only the low 16 bits of the local word belong to the sample.
+0801ecc4;accumulate_threshold_durations;extraout_r2;Double comparison preserves the operands and returns flags. See LIBERO_float_branches.csv.
+0801f15e;u32_to_f64;in_r1;Zero also requires R1 to be zero. Entry 0801F15C copies R0 to R1.
+0801f214;round_decimal_places;extraout_r2,extraout_r3;Double comparison preserves the operands and returns flags. See LIBERO_float_branches.csv.
+0801f998;plot_copy_point_and_compare;extraout_r0,extraout_r1;Comparison preserves R0 and R1. Clamping was checked with ten cases.
+080206ac;fat_render_device_info;in_r3;Read variadic arguments using the format string.
+0802208a;format_integer;extraout_r2;R2 holds the low word of the remainder used to select a digit.
+080223c0;format_decimal_checked;extraout_r2,extraout_r3;Double comparison preserves the operands and returns flags. See LIBERO_float_branches.csv.
+08022568;ntc_resistance_to_kelvin;extraout_r0,extraout_r1,extraout_r2,extraout_r3;Comparison preserves registers. Input is floored at 0.01 before log. Nine numerical cases tested.
+080237d0;f32_trunc_i64_sat;in_r1;Doubling R0 extracts the sign. R2 holds the shifted value of the same float.
+08025752;i64_divmod;extraout_r0,extraout_r1;Quotient and remainder use separate registers. Division by zero takes a separate path outside the test set.
+08025790;u64_divmod;extraout_r0,extraout_r1;Quotient and remainder use separate registers. Division by zero takes a separate path outside the test set.
+080257fc;time_breakdown_core;extraout_r2,extraout_r3;R3:R2 holds the 64-bit time division remainder. Checked against calendar results.
+08026b0c;f64_exp_scaled;extraout_r0;Double comparison preserves the operands and returns flags. See LIBERO_float_branches.csv.
+0802727c;time_compare_era_date;in_r3;The local pointer receives endptr from parse_strtol. R3 at entry does not represent a date.
+080283a8;app_usb_get_descriptor;in_r2;The callback writes the length through a stack pointer. Ignore the initial slot value.
+080289f8;parse_strtoul_checked;unaff_r7;R7 holds the last parsed digit. Review the no-digit and overflow branches.
+0802b230;adc_read_packed_sample;in_r2;Only the low 16 bits of the local word belong to the sample.
+0802b8ec;adc_acquire;extraout_r0,extraout_r1;Comparison preserves both values. Below 0.1 the code selects the limit in R1.
+0802efbc;app_zero_ram_ranges;unaff_r9;R9 provides a relative base for odd destinations. Both tables use even absolute destinations.
+0802f060;app_copy_ram_ranges;unaff_r9;R9 provides a relative base for odd destinations. Both tables use even absolute destinations.

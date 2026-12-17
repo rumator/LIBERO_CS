@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.venv/
+inputs/
+*.bin
+*.pdf
+*.gpr
+*.rep/
+*.env
+*.zip
+.DS_Store

@@ -1,0 +1,135 @@
+﻿site;caller;op;evidence;static_candidates
+080014c6;boot_usb_device_deinit;blx r2;boot msc[1];0800528c boot_usb_msc_deinit
+0800150a;boot_usb_set_class_config;blx r2;boot msc[0];0800522c boot_usb_msc_init
+08001520;boot_usb_clear_class_config;blx r2;boot msc[1];0800528c boot_usb_msc_deinit
+080015cc;boot_usb_out_stage;blx r1;boot msc[4] null, guarded;
+080015e6;boot_usb_out_stage;blx r3;boot msc[6];080053c4 boot_usb_msc_out
+0800166a;boot_usb_in_stage;blx r1;boot msc[3] null, guarded;
+08001694;boot_usb_in_stage;blx r2;boot msc[5];080053ba boot_usb_msc_in
+080016d8;boot_usb_bus_reset;blx r2;boot msc[1];0800528c boot_usb_msc_deinit
+0800171a;boot_usb_start_of_frame;blx r1;boot msc[7] null, guarded;
+0800172c;boot_usb_device_request;add pc,r3;switch ldrb 10 entries at 08001730;
+0800178c;boot_usb_interface_request;blx r2;boot msc[2];080052bc boot_usb_msc_setup
+080017c8;boot_usb_endpoint_request;blx r2;boot msc[2];080052bc boot_usb_msc_setup
+0800181e;boot_usb_endpoint_request;blx r2;boot msc[2];080052bc boot_usb_msc_setup
+08001866;boot_usb_endpoint_request;blx r2;boot msc[2];080052bc boot_usb_msc_setup
+080018fe;boot_usb_get_descriptor;blx r2;boot descriptors[0];08006cb8 boot_usb_descriptor_device
+08001940;boot_usb_get_descriptor;blx r1;boot msc[10];080053ce boot_usb_msc_high_speed_config
+08001948;boot_usb_get_descriptor;blx r1;boot msc[11];080053d6 boot_usb_msc_full_speed_config
+08001958;boot_usb_get_descriptor;add pc,r1;switch ldrb 6 entries at 0800195c;
+0800196e;boot_usb_get_descriptor;blx r2;boot descriptors[1];08006cc8 boot_usb_descriptor_language
+0800197e;boot_usb_get_descriptor;blx r2;boot descriptors[2];08006cf4 boot_usb_descriptor_manufacturer
+0800198e;boot_usb_get_descriptor;blx r2;boot descriptors[3];08006cd0 boot_usb_descriptor_product
+0800199e;boot_usb_get_descriptor;blx r2;boot descriptors[4];08006d06 boot_usb_descriptor_serial
+080019ae;boot_usb_get_descriptor;blx r2;boot descriptors[5];08006d26 boot_usb_descriptor_configuration
+080019be;boot_usb_get_descriptor;blx r2;boot descriptors[6];08006d46 boot_usb_descriptor_interface
+080019d4;boot_usb_get_descriptor;blx r1;boot msc[13];080053ea boot_usb_msc_qualifier
+080019ea;boot_usb_get_descriptor;blx r1;boot msc[12];080053e2 boot_usb_msc_other_speed_config
+08001b64;boot_usb_set_feature;blx r2;boot msc[2];080052bc boot_usb_msc_setup
+08001b90;boot_usb_clear_feature;blx r2;boot msc[2];080052bc boot_usb_msc_setup
+08001caa;boot_signed_divmod;bx r12;return via r12;
+08001cbc;boot_signed_divmod;bx r12;return via r12;
+08001cc6;boot_signed_divmod;bx r12;return via r12;
+08001d9e;boot_format_engine;blx r2;format_to_string callback;080013ca boot_append_byte_advance_cursor
+08002ba6;boot_format_emit_char;blx r3;format_to_string callback;080013ca boot_append_byte_advance_cursor
+08002bd2;boot_format_emit_span;blx r7;format_to_string callback;080013ca boot_append_byte_advance_cursor
+08002c1e;boot_constraint_report_range;blx r3;optional RAM callback via 200032b0;
+0800313e;boot_i64_divmod;bx r12;return via r12;
+080040ca;boot_lcd_draw_character;add pc,r0;switch ldrh 77 entries at 080040cc;
+080044c4;boot_lcd_set_symbol;add pc,r0;switch ldrb 10 entries at 080044c8;
+0800462c;boot_lcd_show_fault_pc_bits;add pc,r0;switch ldrsb 7 entries at 08004630;
+080052f6;boot_usb_msc_setup;blx r0;boot storage[6];08006f7c boot_usb_storage_max_lun
+080054d4;boot_process_usb_stream;add pc,r1;switch ldrsh 8 entries at 080054d8;
+08005818;boot_format_to_string;bx r1;return via r1;
+08005888;boot_bot_init;blx r1;boot storage[0];08006f30 boot_usb_storage_init
+08005bf8;boot_transfer_to_application;blx r0;app vector[1];0802f220 app_Reset
+08005ed8;boot_scsi_test_unit_ready;blx r1;boot storage[2];08006f54 boot_usb_storage_ready
+08005f6c;boot_scsi_read_capacity10;blx r3;boot storage[1];08006f3a boot_usb_storage_capacity
+08005fec;boot_scsi_read_format_capacities;blx r3;boot storage[1];08006f3a boot_usb_storage_capacity
+0800618e;boot_scsi_read10;blx r1;boot storage[2];08006f54 boot_usb_storage_ready
+0800625e;boot_scsi_write10;blx r1;boot storage[2];08006f54 boot_usb_storage_ready
+08006280;boot_scsi_write10;blx r1;boot storage[3];08006f58 boot_usb_storage_write_protected
+080063f0;boot_scsi_read_chunk;blx r7;boot storage[4];08006f5c boot_usb_storage_read
+08006482;boot_scsi_write_chunk;blx r7;boot storage[5];08006f6c boot_usb_storage_write
+08006564;boot_call_sram_entry;bx r12;SRAM entry 20000001, verified initial copy;08007130 boot_ram_program_16_words
+08007042;boot_init_ram_sections;blx r1;relative startup table;08006fc0 boot_zero_ram_ranges,08006ffc boot_copy_ram_ranges
+080070f2;boot_Reset;blx r0;literal;08006e4c boot_clock_reset_and_vtor
+080070f6;boot_Reset;bx r0;literal;080070d4 boot_setup_psp
+0801b8ac;pdf_emit_string;blx r2;pdf context +40, alternatives;0801d3c8 pdf_write_cache_window,0801d49c pdf_buffer_output
+0801d612;pdf_emit_bytes;blx r2;pdf context +40, alternatives;0801d3c8 pdf_write_cache_window,0801d49c pdf_buffer_output
+0801d82c;format_to_string;bx r1;return via r1;
+0801d920;signed_divmod;bx r12;return via r12;
+0801d932;signed_divmod;bx r12;return via r12;
+0801d93c;signed_divmod;bx r12;return via r12;
+0801e004;time_format_calendar;add pc,r1;switch ldrb 12 entries at 0801e008;
+0801f18e;i32_to_f64;bx r12;return via r12;
+0801f9f0;plot_dispatch_series_point;blx r2;plot context +2c;0801a5dc pdf_plot_begin_series
+0801fa1c;plot_dispatch_series_point;blx r2;plot context +30;0801a638 pdf_plot_continue_series
+0801fa24;plot_dispatch_series_point;blx r2;plot context +30;0801a638 pdf_plot_continue_series
+0801fa40;plot_dispatch_series_point;blx r2;plot context +30;0801a638 pdf_plot_continue_series
+0801fa4a;plot_dispatch_series_point;blx r2;plot context +30;0801a638 pdf_plot_continue_series
+0801fa66;plot_dispatch_series_point;blx r2;plot context +34;0801a684 pdf_plot_end_series
+0801faa0;plot_run_callbacks;blx r3;plot context +24;0801a0d8 pdf_plot_axes_and_guides
+0801fb86;plot_run_callbacks;blx r1;plot context +38;0801a6d8 pdf_plot_check_empty
+0801fbbc;plot_run_callbacks;blx r2;plot context +28;0801a544 pdf_plot_next_sample
+08020e40;usb_read_iso_sector;add pc,r1;switch ldrb 16 entries at 08020e44;
+080213fa;format_engine;blx r2;format_to_string callback;0801b482 append_byte_advance_cursor
+08022202;format_emit_char;blx r3;format_to_string callback;0801b482 append_byte_advance_cursor
+0802222e;format_emit_span;blx r7;format_to_string callback;0801b482 append_byte_advance_cursor
+08023548;f64_trunc_i32_sat;bx r12;return via r12;
+0802355a;f64_trunc_i32_sat;bx r12;return via r12;
+080237e2;f32_trunc_i64_sat;bx r3;return via r3;
+080237fa;f32_trunc_i64_sat;bx r3;return via r3;
+08023a36;f64_trunc_i64_sat;bx r12;return via r12;
+08023a4e;f64_trunc_i64_sat;bx r12;return via r12;
+08024172;lcd_draw_character;add pc,r0;switch ldrh 77 entries at 08024174;
+08024650;lcd_set_symbol;add pc,r0;switch ldrb 10 entries at 08024654;
+08024708;lcd_clear_symbol;add pc,r0;switch ldrb 10 entries at 0802470c;
+08024854;lcd_show_fault_pc_bits;add pc,r0;switch ldrsb 7 entries at 08024858;
+08024c70;config_parse;add pc,r1;switch ldrsh 9 entries at 08024c74;
+0802570a;constraint_report_range;blx r3;optional RAM callback via 200043e0;
+0802578c;i64_divmod;bx r12;return via r12;
+080273b2;time_expand_conversion;add pc,r1;switch ldrh 86 entries at 080273b4;
+08027990;app_usb_device_deinit;blx r2;app msc[1];08027c4a app_usb_msc_deinit
+080279d4;app_usb_set_class_config;blx r2;app msc[0];08027bec app_usb_msc_init
+080279ea;app_usb_clear_class_config;blx r2;app msc[1];08027c4a app_usb_msc_deinit
+08027a96;app_usb_out_stage;blx r1;app msc[4] null, guarded;
+08027ab0;app_usb_out_stage;blx r3;app msc[6];08027d82 app_usb_msc_out
+08027b34;app_usb_in_stage;blx r1;app msc[3] null, guarded;
+08027b5e;app_usb_in_stage;blx r2;app msc[5];08027d78 app_usb_msc_in
+08027ba2;app_usb_bus_reset;blx r2;app msc[1];08027c4a app_usb_msc_deinit
+08027be4;app_usb_start_of_frame;blx r1;app msc[7] null, guarded;
+08027cb4;app_usb_msc_setup;blx r0;app storage[6];0802ef78 app_usb_storage_max_lun
+08028204;app_usb_device_request;add pc,r3;switch ldrb 10 entries at 08028208;
+08028264;app_usb_interface_request;blx r2;app msc[2];08027c7a app_usb_msc_setup
+080282a0;app_usb_endpoint_request;blx r2;app msc[2];08027c7a app_usb_msc_setup
+080282f6;app_usb_endpoint_request;blx r2;app msc[2];08027c7a app_usb_msc_setup
+0802833e;app_usb_endpoint_request;blx r2;app msc[2];08027c7a app_usb_msc_setup
+080283d6;app_usb_get_descriptor;blx r2;app descriptors[0];0802e6bc app_usb_descriptor_device
+08028418;app_usb_get_descriptor;blx r1;app msc[10];08027d8c app_usb_msc_high_speed_config
+08028420;app_usb_get_descriptor;blx r1;app msc[11];08027d94 app_usb_msc_full_speed_config
+08028430;app_usb_get_descriptor;add pc,r1;switch ldrb 6 entries at 08028434;
+08028446;app_usb_get_descriptor;blx r2;app descriptors[1];0802e6dc app_usb_descriptor_language
+08028456;app_usb_get_descriptor;blx r2;app descriptors[2];0802e708 app_usb_descriptor_manufacturer
+08028466;app_usb_get_descriptor;blx r2;app descriptors[3];0802e6e4 app_usb_descriptor_product
+08028476;app_usb_get_descriptor;blx r2;app descriptors[4];0802e71a app_usb_descriptor_serial
+08028486;app_usb_get_descriptor;blx r2;app descriptors[5];0802e73a app_usb_descriptor_configuration
+08028496;app_usb_get_descriptor;blx r2;app descriptors[6];0802e75a app_usb_descriptor_interface
+080284ac;app_usb_get_descriptor;blx r1;app msc[13];08027db6 app_usb_msc_qualifier
+080284c2;app_usb_get_descriptor;blx r1;app msc[12];08027dae app_usb_msc_other_speed_config
+0802863c;app_usb_set_feature;blx r2;app msc[2];08027c7a app_usb_msc_setup
+08028668;app_usb_clear_feature;blx r2;app msc[2];08027c7a app_usb_msc_setup
+08028792;app_bot_init;blx r1;app storage[0];0802ef34 app_usb_storage_init
+08029c56;app_scsi_test_unit_ready;blx r1;app storage[2];0802ef50 app_usb_storage_ready
+08029cf8;app_scsi_read_capacity10;blx r3;app storage[1];0802ef38 app_usb_storage_capacity
+08029d78;app_scsi_read_format_capacities;blx r3;app storage[1];0802ef38 app_usb_storage_capacity
+08029f08;app_scsi_read10;blx r1;app storage[2];0802ef50 app_usb_storage_ready
+08029fd4;app_scsi_write10;blx r1;app storage[2];0802ef50 app_usb_storage_ready
+08029ff6;app_scsi_write10;blx r1;app storage[3];0802ef54 app_usb_storage_write_protected
+0802a15a;app_scsi_read_chunk;blx r7;app storage[4];0802ef58 app_usb_storage_read
+0802a1f2;app_scsi_write_chunk;blx r7;app storage[5];0802ef68 app_usb_storage_write
+0802a42c;app_state_loop;add pc,r1;switch ldrh 6 entries at 0802a430;
+0802b3ea;lcd_render_measurement;add pc,r1;switch ldrb 10 entries at 0802b3ec;
+0802f0d2;app_init_ram_sections;blx r1;relative startup table;0802efbc app_zero_ram_ranges,0802f060 app_copy_ram_ranges
+0802f222;app_Reset;blx r0;literal;0802eda8 app_clock_reset_and_vtor
+0802f226;app_Reset;bx r0;literal;0802f1cc app_setup_psp
