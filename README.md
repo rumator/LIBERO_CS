@@ -4,7 +4,7 @@ A reverse-engineering notebook for one STM32 temperature logger. Start with a fu
 
 **Snapshot** · Ghidra db.23 · ARM little-endian Cortex · 192 KiB FLASH · 905 functions · 46,454 instructions
 
-> **Private research data.** The Ghidra archive embeds the captured FLASH, including device-specific data. Keep this repository private. Review the archive and all generated files before redistributing them.
+> **Private research data.** The original FLASH and EEPROM captures contain device-specific information and may include shipment records and access-control data. The Ghidra archive also embeds FLASH. Keep this repository private. Review the archive and all generated files before redistributing them.
 
 ## Start here
 
@@ -60,6 +60,7 @@ Names, inferred types and comments reflect the analysis. The [C-like output](exp
 
 ## Repository layout
 
+- [inputs](inputs/) contains the two unmodified captures used for this analysis.
 - [ghidra](ghidra/) holds the verified packed program and a read-only export script.
 - [exports](exports/) preserves function boundaries, data, signatures, assembly, flow references and pseudocode.
 - [analysis](analysis/) contains the evidence tables. CSV files use semicolons and a header. TSV exports have no header.
@@ -67,4 +68,4 @@ Names, inferred types and comments reflect the analysis. The [C-like output](exp
 - [tests](tests/) and [tools](tools/) contain local checks and the emulator runner.
 - [SHA256SUMS](SHA256SUMS) records the release files. The check covers the archive as a binary file.
 
-The published snapshot consolidates earlier analysis passes. It excludes superseded project copies, separate raw memory dumps, experimental programming images, credentials and standalone shipment records. No firmware licensing rights are asserted.
+The published snapshot consolidates earlier analysis passes. The backup includes both original binary inputs. Superseded project copies, experimental programming images and separately extracted shipment reports are excluded. No firmware licensing rights are asserted.

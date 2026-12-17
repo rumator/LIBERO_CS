@@ -33,11 +33,11 @@ The packed program preserves the verified db.23 database. Later review notes and
 
 ## Original-image tests
 
-Install [the pinned dependencies](../requirements.txt) in a virtual environment. Supply a directory containing a matching FLASH image. EEPROM is optional and enables the STOP test. Never place private captures in a commit.
+Install [the pinned dependencies](../requirements.txt) in a virtual environment. The default input directory is [inputs](../inputs/). Both original captures are included. An alternative directory can be passed explicitly. Without EEPROM the runner skips the STOP test. Keep additional captures outside Git.
 
 ```sh
 python -m pip install -r requirements.txt
-python tools/emulate.py path/to/local/captures
+python tools/emulate.py
 ```
 
 | Input | Size | SHA-256 |

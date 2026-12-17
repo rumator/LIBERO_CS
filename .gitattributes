@@ -1,5 +1,6 @@
 * -text
 *.gzf binary
+*.bin binary
 *.md text eol=lf
 *.py text eol=lf
 *.java text eol=lf
