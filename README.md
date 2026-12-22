@@ -4,7 +4,6 @@ A reverse-engineering notebook for one STM32 temperature logger. Start with a fu
 
 **Snapshot** · Ghidra db.23 · ARM little-endian Cortex · 192 KiB FLASH · 905 functions · 46,454 instructions
 
-> **Private research data.** The original FLASH and EEPROM captures contain device-specific information and may include shipment records and access-control data. The Ghidra archive also embeds FLASH. Keep this repository private. Review the archive and all generated files before redistributing them.
 
 ## Start here
 
